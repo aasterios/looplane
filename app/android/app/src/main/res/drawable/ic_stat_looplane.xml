@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Notification icon: a loop with a note head (white silhouette, Android tints it). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M12,3a9,9 0,1 0,9 9h-2.5a6.5,6.5 0,1 1,-6.5 -6.5V3zM15,3v7.3a2.6,2.6 0,1 0,2 2.5V6h3V3h-5z" />
+</vector>

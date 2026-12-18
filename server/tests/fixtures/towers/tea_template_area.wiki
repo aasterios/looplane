@@ -1,0 +1,50 @@
+<noinclude>__NOTOC__</noinclude>{{#switch:{{{1|}}}
+|TEA|tea|1={{Emblem|TEA|{{{2|30px}}}}} [[The Eternal Abyss (Area)|The Eternal Abyss]]
+|PoM|pom|2={{Emblem|PoM|{{{2|30px}}}}} [[Pit of Misery]]
+|TM|tm|3={{Emblem|TM|{{{2|30px}}}}} [[Timeless Manor]]
+|SN|sn|4={{Emblem|SN|{{{2|30px}}}}} [[Starry Night]]
+|TFB|TFH|nil|5={{Emblem|TFH|{{{2|30px}}}}} [[The Final Horizon]]
+}}</span><noinclude>
+<!--if i add etoh areas then i'll either do all the ones mentioned in the towers' pages or just every area. no in-between. but the problem is that not all etoh emblems are in the Emblem template so i'll have to add those too.-->
+{{Header|Areas}}
+*{{Area|TEA}}
+*{{Area|PoM}}
+*{{Area|TM}}
+*{{Area|SN}}
+*{{Area|TFH}}
+
+{{Header|areas with small emblems}}
+*{{Area|TEA|20px}}
+*{{Area|PoM|20px}}
+*{{Area|TM|20px}}
+*{{Area|SN|20px}}
+*{{Area|TFH|20px}}
+
+<templatedata>
+{
+	"params": {
+		"1": {
+			"label": "Area",
+			"type": "number",
+			"suggestedvalues": [
+				"TEA",
+				"PoM",
+				"TM",
+				"SN",
+				"TFH"
+			],
+			"required": true
+		},
+		"2": {
+			"label": "Pixel Size",
+			"type": "unknown",
+			"suggestedvalues": [
+				"20px"
+			],
+			"suggested": true
+		}
+	},
+	"description": "Area page linker with emblem. \nField 1 = Area name. \nField 2 = Pixel size (small = 20px)."
+}
+</templatedata>
+</noinclude>

@@ -1,0 +1,72 @@
+{{Unreleased}}{{Unfinished|image (from its own place)}}{{TowerInfobox
+|image1=Placeholder.jpeg
+|caption1=ToTF as seen in Mesa.
+|tower_type=[[Tower]]
+|number_of_floors=10
+|found_in=[[Mesa]]
+|difficulty={{Diff|Horrific}} [[Horrific]] (12.??)
+|prizes=
+|creator(s)=*zyxztn
+*Yellow78Dog
+|confirmation_date=November 20, 2026
+|date_added=
+}}'''Tower of Thje Floor''' ('''ToTF''') is a {{Diff|Horrific|20px}} [[Horrific]] difficulty, horizontal-based [[Tower]] located in [[Mesa]]. It was made by zyxztn and Yellow78Dog. This tower was leaked alongside another update by jae showing a new progress bar update that is planned to release into the game in the future<ref>[https://discordapp.com/channels/989582230428987493/989588309888094208/1573522752055279757 Check out my new PB on Tower of Thje Floor -jae]</ref>
+
+== Music ==
+{| class="wikitable mw-collapsible" style="text-align:center;"
+! colspan="31" style="text-align:center; width: 1%;" |{{PAGENAME}} Soundtrack
+|-
+!Floor
+!Music
+|-
+!Floor 1
+|[https://youtu.be/NQ3IH8V6qg0 Ketsuipachi Arrange - Last Words (Ending)]
+|-
+!Floor 2
+|[https://youtu.be/W-zhoqQD0CQ DoDonPachi SaiDaiOuJou - Ai (Stage 3)]
+|-
+!Floor 3
+|[https://youtu.be/10De8ut6tpA DoDonPachi SaiDaiOuJou - Michi (Stage 5)]
+|-
+!Floors 4-5
+|[https://youtu.be/gDyFGyOj564 DoDonPachi Maximum - Interception (Stage 3)]
+|-
+!Floor 6
+|[https://youtu.be/ITleLj1evHs Ketsuipachi Arrange - Evening Armada (Stage 3)]
+|-
+!Floors 7-8
+|[https://youtu.be/ACB2eJRGhCY Ketsuipachi Arrange - Day of Judgment (Stage 5)]
+|-
+!Floor 9
+|[https://youtu.be/VfFfDiNeTgI Ketsuipachi Arrange - Noisy Town (Stage 1)]
+|-
+!Floor 10
+|[https://youtu.be/YIp1S0VfJVI Home - Above All]
+|}
+
+== Floor Colors ==
+{{ColorTableHeader|{{ColorTableRow|130|143|116|name=Floor 1}}
+{{ColorTableRow|143|131|110|name=Floor 2}}
+{{ColorTableRow|143|128|128|name=Floor 3}}
+{{ColorTableRow|143|98|103|name=Floor 4}}
+{{ColorTableRow|108|107|143|name=Floor 5}}
+{{ColorTableRow|103|138|143|name=Floor 6}}
+{{ColorTableRow|143|143|143|name=Floor 7}}
+{{ColorTableRow|91|154|76|name=Floor 8}}
+{{ColorTableRow|184|122|94|name=Floor 9}}
+{{ColorTableRow|81|83|97|name=Floor 10}}|table-name=Floor}}
+
+== Trivia ==
+
+* This tower can also be found in [https://www.roblox.com/games/15873244701/The-Eternal-Abyss The Eternal Abyss] in the Pit of Misery area.
+* This tower and [[Tower of The Homefinder]] were both added due to jae wanting to grind them but didn't want to do it inside of The Eternal Abyss.<ref>[https://discordapp.com/channels/989582230428987493/989592597645389876/1574027994106826856 totf got in like how toth got in right -Natey081 reason is not confirmed but probably -aeligature5040 yes -jae]</ref>
+
+== External Links ==
+[https://pom2.fandom.com/wiki/Tower_of_Thje_Floor Tower of Thje Floor] on [https://pom2.fandom.com/wiki/The_Eternal_Abyss The Eternal Abyss Wiki]
+
+== References ==
+<references />
+[[Category:Horizontal]]
+[[Category:Horrific]]
+[[Category:Unreleased content]]
+[[Category:Mesa]]

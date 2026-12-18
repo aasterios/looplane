@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Looplane: set up your server</title>
+<style>
+  :root { color-scheme: dark; --bg:#0a0a14; --card:#14142a; --card2:#1e1e3a; --line:#2c2c4e; --text:#ececf6; --muted:#a2a2c0; --accent:#18a957; --note:#818cf8; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font:16px/1.55 "Segoe UI", system-ui, sans-serif; }
+  main { max-width:720px; margin:0 auto; padding:24px 16px 64px; }
+  h1 { font-size:1.6rem; margin:0 0 4px; }
+  p { margin:8px 0; }
+  .muted { color:var(--muted); }
+  button { font:inherit; color:var(--text); background:var(--card2); border:1px solid var(--line); border-radius:8px; padding:8px 14px; cursor:pointer; }
+  button:hover:not(:disabled) { border-color:var(--accent); }
+  button:focus-visible { outline:2px solid var(--note); outline-offset:2px; }
+  button.primary { background:var(--accent); border-color:var(--accent); color:#04130a; font-weight:600; }
+  button:disabled { opacity:.45; cursor:default; }
+  .languages { display:flex; gap:12px; flex-wrap:wrap; justify-content:center; margin-top:24px; }
+  .languages button { min-width:140px; font-size:1.1rem; padding:16px; }
+  .top { display:flex; justify-content:space-between; align-items:flex-start; gap:12px; flex-wrap:wrap; }
+  .bar { height:8px; background:var(--card2); border-radius:8px; overflow:hidden; margin:16px 0 4px; }
+  .bar div { height:100%; background:var(--accent); transition:width .25s; }
+  section { background:var(--card); border:1px solid var(--line); border-radius:12px; margin:10px 0; }
+  section.done { border-color:var(--accent); }
+  .head { display:flex; width:100%; gap:12px; align-items:center; text-align:left; background:none; border:0; padding:14px 16px; font-weight:600; }
+  .mark { flex:none; width:28px; height:28px; border-radius:50%; border:2px solid var(--line); display:grid; place-items:center; font-size:.85rem; }
+  .done .mark { background:var(--accent); border-color:var(--accent); color:#04130a; }
+  .body { padding:0 16px 16px 56px; }
+  .body ol, .body ul { padding-left:20px; margin:8px 0; }
+  .body li { margin:4px 0; }
+  .what { border-left:3px solid var(--note); background:var(--card2); border-radius:0 8px 8px 0; padding:8px 12px; margin:12px 0; }
+  .what > b { color:var(--note); }
+  .cmd { display:flex; gap:8px; align-items:center; background:#000; border-radius:8px; padding:8px 8px 8px 12px; margin:8px 0; }
+  .cmd code { flex:1; overflow-x:auto; white-space:nowrap; font-family:Consolas, monospace; }
+  code { font-family:Consolas, monospace; background:var(--card2); border-radius:4px; padding:1px 5px; overflow-wrap:anywhere; }
+  .cmd code { background:none; padding:0; }
+  .actions { display:flex; gap:8px; flex-wrap:wrap; margin-top:12px; }
+  .finished { border:1px solid var(--accent); border-radius:12px; padding:16px; margin-top:16px; }
+  @media (max-width:520px) { .body { padding-left:16px; } }
+  @media (prefers-reduced-motion: reduce) { .bar div { transition:none; } }
+</style>
+</head>
+<body>
+<main id="page"><noscript>This guide needs JavaScript. Open it in Chrome, Edge or Firefox.</noscript></main>
+<script>
+"use strict";
+const SETUP = "powershell -ExecutionPolicy Bypass -File setup.ps1";
+const REMOVE = "powershell -ExecutionPolicy Bypass -File server\\install_autostart.ps1 -Remove";
+const HEALTH = "http://localhost:5000/api/health";
+const cmd = c => `<div class="cmd"><code>${c}</code><button data-copy="${c}"></button></div>`;
+const what = (title, items) => `<div class="what"><b>${title}</b><ul>${items.map(i => `<li>${i}</li>`).join("")}</ul></div>`;
+
+const T = {
+en: {
+  name: "English", title: "Set up your Looplane server",
+  intro: "Open each step, do it, then tick it off. The next step opens when the one before is ticked.",
+  done: "I did this", skip: "I don't need this", progress: (a, b) => `${a} of ${b} done`,
+  copy: "Copy", copied: "Copied", again: "Start over", lang: "Change language", changes: "What this changes on your computer",
+  finished: "All done. Your server is set up and your devices are connected.",
+  steps: [
+    ["What you are installing", `<p>Looplane has two parts: the <b>server</b>, a small program on your own Windows PC that finds, downloads and keeps your music, and the <b>app</b> (Windows and Android) that plays it.</p>
+      <p>You need a Windows 10 or 11 PC. An Android phone is optional. The phone can search and download only while your PC is on.</p>
+      <p>The server is yours alone. Your library is not shared with the person who sent you Looplane, or with anyone else.</p>`],
+    ["Unpack the server folder", `<ol><li>Right-click <code>Looplane-Server-….zip</code> &gt; <b>Extract all</b>.</li>
+      <li>Put it somewhere it can stay, for example <code>C:\\Looplane-Server</code>. The server runs from this folder, so don't move or delete it later.</li></ol>`],
+    ["Install Python and ffmpeg", `<p>Python runs the server; ffmpeg converts audio. Press <b>Win</b>, type <b>Terminal</b>, open it, and run these one at a time:</p>
+      ${cmd("winget install Python.Python.3.13")}${cmd("winget install Gyan.FFmpeg")}
+      <p>Then close the Terminal window. Already have Python 3.11 or newer and ffmpeg? Just tick this step.</p>` +
+      what("What this changes on your computer", ["Installs two free programs from their official packages. You can remove them later in Settings &gt; Apps."])],
+    ["Run the setup script", `<ol><li>Open the <code>Looplane-Server</code> folder, right-click an empty spot &gt; <b>Open in Terminal</b>.</li><li>Run:</li></ol>${cmd(SETUP)}
+      <p>It asks for your language, installs what the server needs (a few minutes) and ends with a green "Done".</p>
+      <p>If it says programs are missing, install them, open a new Terminal and run it again.</p>` +
+      what("What this changes on your computer", ["Downloads the server's Python libraries from the internet into <code>server\\venv</code>, inside this folder only.",
+        "Creates an empty <code>dist</code> folder for future phone updates.",
+        "Adds a Windows scheduled task, <b>Looplane Server</b>, that starts the server without a window each time you sign in, and starts it now.",
+        "<code>-ExecutionPolicy Bypass</code> lets this one script run; it doesn't change your settings. You can read <code>setup.ps1</code> in Notepad first."])],
+    ["Answer Windows Firewall", `<p>Windows may ask whether <code>pythonw.exe</code> may accept connections. Tick <b>Private networks</b> only, not Public, then <b>Allow</b>.</p>
+      <p>No question? Then there's nothing to do.</p>` +
+      what("What this changes on your computer", ["Lets devices on your home network reach the server on port 5000. It is needed for your phone."])],
+    ["Check that the server answers", `<p>Open this address in your browser on this PC:</p>${cmd(HEALTH)}
+      <p>You should see text containing <code>"status":"ok"</code>. If the page doesn't load, wait a minute and try again, or restart the PC.</p>`],
+    ["Open Looplane on the PC", `<ol><li>Unpack <code>Looplane-Windows-….zip</code> and run <code>looplane.exe</code>.</li>
+      <li>If Windows says the publisher is unknown: <b>More info &gt; Run anyway</b>. The app isn't signed with a paid certificate.</li>
+      <li>Choose a language and read the short tutorial. On this PC the app connects to your server by itself.</li></ol>`],
+    ["Connect your phone", `<ol><li>Copy <code>Looplane-….apk</code> to the phone, open it, and allow installing from that source when Android asks.</li>
+      <li>Phone and PC must be on the same Wi-Fi.</li>
+      <li>On the PC: <b>Settings &gt; Pair a phone</b>.</li>
+      <li>On the phone: <b>Settings &gt; Connect to server &gt; Scan QR code</b>.</li></ol>
+      <p><b>Keep the QR code to yourself:</b> whoever scans it gets full access to your library.</p>`, "optional"],
+    ["Use it away from home", `<p>By default the phone reaches the server only on your home Wi-Fi. To use it anywhere, install the free <b>Tailscale</b> app on the PC and the phone, sign in to the same account on both, and pair the phone again.</p>
+      <p><b>Never</b> open port 5000 on your router.</p>`, "optional"],
+    ["Know where your data is", `<ul><li>Music, covers, playlists and history: <code>Desktop\\music</code> on your PC. The server's password is in <code>config.json</code> there. A daily copy of the library database is kept beside it.</li>
+      <li>Who can connect: only devices on your home network or your Tailscale, and only with the password (the QR code).</li>
+      <li>What the server contacts: the music and video sites you search or paste links from (such as YouTube, SoundCloud, Spotify), Apple's podcast search and the podcast feeds you follow, the Roblox tower wikis on fandom.com, and Python's package site, once a week, to update its download tools. Those sites see your internet address, as with a browser.</li>
+      <li>There is no account and no statistics are sent to anyone who made or shared Looplane.</li></ul>`],
+    ["Updating and removing", `<p><b>Update the phone:</b> put the new APK into the <code>dist</code> folder here, then in the app: <b>Settings &gt; App version &gt; Install</b>.</p>
+      <p><b>Update the PC app:</b> close Looplane and unpack the new ZIP into the same place.</p>
+      <p><b>Update the server:</b> unpack the new server ZIP over this folder, run the setup script again and restart the PC.</p>
+      <p><b>Remove the server:</b> run this in the server folder, restart the PC, then delete the folder. Delete <code>Desktop\\music</code> too only if you want your music gone.</p>${cmd(REMOVE)}`],
+  ],
+},
+es: {
+  name: "Español", title: "Instala tu servidor de Looplane",
+  intro: "Abre cada paso, hazlo y márcalo. El siguiente se abre cuando marcas el anterior.",
+  done: "Hecho", skip: "No lo necesito", progress: (a, b) => `${a} de ${b} hechos`,
+  copy: "Copiar", copied: "Copiado", again: "Empezar de nuevo", lang: "Cambiar idioma", changes: "Qué cambia en tu ordenador",
+  finished: "Todo listo. Tu servidor está instalado y tus dispositivos conectados.",
+  steps: [
+    ["Qué vas a instalar", `<p>Looplane tiene dos partes: el <b>servidor</b>, un pequeño programa en tu PC con Windows que busca, descarga y guarda tu música, y la <b>app</b> (Windows y Android) que la reproduce.</p>
+      <p>Necesitas un PC con Windows 10 u 11. El teléfono Android es opcional. El teléfono solo puede buscar y descargar mientras el PC está encendido.</p>
+      <p>El servidor es solo tuyo. Tu biblioteca no se comparte con quien te envió Looplane ni con nadie más.</p>`],
+    ["Descomprime la carpeta del servidor", `<ol><li>Clic derecho en <code>Looplane-Server-….zip</code> &gt; <b>Extraer todo</b>.</li>
+      <li>Ponla en un sitio fijo, por ejemplo <code>C:\\Looplane-Server</code>. El servidor funciona desde esa carpeta: no la muevas ni la borres después.</li></ol>`],
+    ["Instala Python y ffmpeg", `<p>Python ejecuta el servidor; ffmpeg convierte el audio. Pulsa <b>Win</b>, escribe <b>Terminal</b>, ábrelo y ejecuta estas órdenes de una en una:</p>
+      ${cmd("winget install Python.Python.3.13")}${cmd("winget install Gyan.FFmpeg")}
+      <p>Después cierra la ventana de Terminal. ¿Ya tienes Python 3.11 o posterior y ffmpeg? Marca el paso sin más.</p>` +
+      what("Qué cambia en tu ordenador", ["Instala dos programas gratuitos desde sus paquetes oficiales. Puedes quitarlos en Configuración &gt; Aplicaciones."])],
+    ["Ejecuta el script de instalación", `<ol><li>Abre la carpeta <code>Looplane-Server</code>, clic derecho en un hueco &gt; <b>Abrir en Terminal</b>.</li><li>Ejecuta:</li></ol>${cmd(SETUP)}
+      <p>Pregunta el idioma, instala lo que necesita el servidor (unos minutos) y termina con un "Listo" en verde.</p>
+      <p>Si dice que faltan programas, instálalos, abre otro Terminal y ejecútalo de nuevo.</p>` +
+      what("Qué cambia en tu ordenador", ["Descarga de internet las bibliotecas de Python del servidor en <code>server\\venv</code>, solo dentro de esta carpeta.",
+        "Crea una carpeta <code>dist</code> vacía para las futuras actualizaciones del teléfono.",
+        "Añade una tarea programada de Windows, <b>Looplane Server</b>, que inicia el servidor sin ventana cada vez que inicias sesión, y lo inicia ahora.",
+        "<code>-ExecutionPolicy Bypass</code> permite ejecutar solo este script; no cambia tus ajustes. Puedes leer antes <code>setup.ps1</code> con el Bloc de notas."])],
+    ["Responde al Firewall de Windows", `<p>Windows puede preguntar si <code>pythonw.exe</code> puede aceptar conexiones. Marca solo <b>Redes privadas</b>, no públicas, y pulsa <b>Permitir</b>.</p>
+      <p>¿No pregunta nada? Entonces no hay que hacer nada.</p>` +
+      what("Qué cambia en tu ordenador", ["Permite que los dispositivos de tu red de casa lleguen al servidor por el puerto 5000. Hace falta para el teléfono."])],
+    ["Comprueba que el servidor responde", `<p>Abre esta dirección en el navegador de este PC:</p>${cmd(HEALTH)}
+      <p>Debe aparecer un texto con <code>"status":"ok"</code>. Si no carga, espera un minuto y prueba otra vez, o reinicia el PC.</p>`],
+    ["Abre Looplane en el PC", `<ol><li>Descomprime <code>Looplane-Windows-….zip</code> y abre <code>looplane.exe</code>.</li>
+      <li>Si Windows avisa de un editor desconocido: <b>Más información &gt; Ejecutar de todas formas</b>. La app no está firmada con un certificado de pago.</li>
+      <li>Elige idioma y lee el breve tutorial. En este PC la app se conecta sola a tu servidor.</li></ol>`],
+    ["Conecta tu teléfono", `<ol><li>Copia <code>Looplane-….apk</code> al teléfono, ábrelo y permite instalar desde esa fuente cuando Android lo pregunte.</li>
+      <li>El teléfono y el PC deben estar en la misma Wi-Fi.</li>
+      <li>En el PC: <b>Ajustes &gt; Vincular un teléfono</b>.</li>
+      <li>En el teléfono: <b>Ajustes &gt; Conectar con el servidor &gt; Escanear código QR</b>.</li></ol>
+      <p><b>No enseñes el código QR a nadie:</b> quien lo escanee tiene acceso completo a tu biblioteca.</p>`, "optional"],
+    ["Úsalo fuera de casa", `<p>Por defecto el teléfono solo llega al servidor por la Wi-Fi de casa. Para usarlo en cualquier sitio, instala la app gratuita <b>Tailscale</b> en el PC y en el teléfono, entra en la misma cuenta en los dos y vuelve a vincular el teléfono.</p>
+      <p><b>Nunca</b> abras el puerto 5000 en el router.</p>`, "optional"],
+    ["Dónde están tus datos", `<ul><li>Música, carátulas, listas e historial: <code>Desktop\\music</code> (Escritorio) de tu PC. La contraseña del servidor está ahí, en <code>config.json</code>. Al lado se guarda una copia diaria de la base de datos.</li>
+      <li>Quién puede conectarse: solo dispositivos de tu red de casa o de tu Tailscale, y solo con la contraseña (el código QR).</li>
+      <li>Con qué se conecta el servidor: los sitios de música y vídeo en los que buscas o cuyos enlaces pegas (como YouTube, SoundCloud, Spotify), el buscador de pódcast de Apple y los canales que sigues, las wikis de torres de Roblox en fandom.com y, una vez por semana, el sitio de paquetes de Python para actualizar sus herramientas de descarga. Esos sitios ven tu dirección de internet, como con un navegador.</li>
+      <li>No hay cuenta y no se envían estadísticas a quien hizo o compartió Looplane.</li></ul>`],
+    ["Actualizar y quitar", `<p><b>Actualizar el teléfono:</b> pon el APK nuevo en la carpeta <code>dist</code> de aquí y en la app: <b>Ajustes &gt; Versión de la app &gt; Instalar</b>.</p>
+      <p><b>Actualizar la app del PC:</b> cierra Looplane y descomprime el ZIP nuevo en el mismo sitio.</p>
+      <p><b>Actualizar el servidor:</b> descomprime el ZIP nuevo sobre esta carpeta, ejecuta otra vez el script y reinicia el PC.</p>
+      <p><b>Quitar el servidor:</b> ejecuta esto en la carpeta del servidor, reinicia el PC y borra la carpeta. Borra también <code>Desktop\\music</code> solo si quieres eliminar tu música.</p>${cmd(REMOVE)}`],
+  ],
+},
+pl: {
+  name: "Polski", title: "Ustaw swój serwer Looplane",
+  intro: "Otwórz każdy krok, zrób go i odhacz. Następny otworzy się po odhaczeniu poprzedniego.",
+  done: "Zrobione", skip: "Nie potrzebuję", progress: (a, b) => `Zrobione: ${a} z ${b}`,
+  copy: "Kopiuj", copied: "Skopiowane", again: "Od początku", lang: "Zmień język", changes: "Co to zmienia na komputerze",
+  finished: "Gotowe. Serwer działa, a urządzenia są połączone.",
+  steps: [
+    ["Co instalujesz", `<p>Looplane to dwie części: <b>serwer</b>, mały program na Twoim komputerze z Windows, który szuka, pobiera i trzyma muzykę, oraz <b>aplikacja</b> (Windows i Android), która ją odtwarza.</p>
+      <p>Potrzebujesz komputera z Windows 10 lub 11. Telefon z Androidem jest opcjonalny. Telefon szuka i pobiera tylko, gdy komputer jest włączony.</p>
+      <p>Serwer jest tylko Twój. Twojej biblioteki nie widzi osoba, która dała Ci Looplane, ani nikt inny.</p>`],
+    ["Rozpakuj folder serwera", `<ol><li>Kliknij prawym na <code>Looplane-Server-….zip</code> &gt; <b>Wyodrębnij wszystkie</b>.</li>
+      <li>Umieść go w stałym miejscu, np. <code>C:\\Looplane-Server</code>. Serwer działa z tego folderu, więc później go nie przenoś ani nie usuwaj.</li></ol>`],
+    ["Zainstaluj Pythona i ffmpeg", `<p>Python uruchamia serwer, ffmpeg przetwarza dźwięk. Naciśnij <b>Win</b>, wpisz <b>Terminal</b>, otwórz go i uruchom po kolei:</p>
+      ${cmd("winget install Python.Python.3.13")}${cmd("winget install Gyan.FFmpeg")}
+      <p>Potem zamknij okno Terminala. Masz już Pythona 3.11 lub nowszego i ffmpeg? Po prostu odhacz ten krok.</p>` +
+      what("Co to zmienia na komputerze", ["Instaluje dwa darmowe programy z oficjalnych paczek. Usuniesz je w Ustawienia &gt; Aplikacje."])],
+    ["Uruchom skrypt instalacyjny", `<ol><li>Otwórz folder <code>Looplane-Server</code>, kliknij prawym w puste miejsce &gt; <b>Otwórz w terminalu</b>.</li><li>Uruchom:</li></ol>${cmd(SETUP)}
+      <p>Zapyta o język, zainstaluje to, czego potrzebuje serwer (kilka minut) i zakończy zielonym „Gotowe”.</p>
+      <p>Jeśli brakuje programów, zainstaluj je, otwórz nowy Terminal i uruchom jeszcze raz.</p>` +
+      what("Co to zmienia na komputerze", ["Pobiera z internetu biblioteki Pythona dla serwera do <code>server\\venv</code>, tylko w tym folderze.",
+        "Tworzy pusty folder <code>dist</code> na przyszłe aktualizacje telefonu.",
+        "Dodaje zadanie w Harmonogramie Windows, <b>Looplane Server</b>, które uruchamia serwer bez okna po każdym zalogowaniu, i uruchamia go teraz.",
+        "<code>-ExecutionPolicy Bypass</code> pozwala uruchomić tylko ten skrypt; nie zmienia ustawień. Wcześniej możesz przeczytać <code>setup.ps1</code> w Notatniku."])],
+    ["Odpowiedz Zaporze Windows", `<p>Windows może zapytać, czy <code>pythonw.exe</code> może przyjmować połączenia. Zaznacz tylko <b>Sieci prywatne</b>, nie publiczne, i kliknij <b>Zezwól</b>.</p>
+      <p>Nie zapytał? To nic nie rób.</p>` +
+      what("Co to zmienia na komputerze", ["Urządzenia w Twojej sieci domowej mogą łączyć się z serwerem na porcie 5000. Potrzebne dla telefonu."])],
+    ["Sprawdź, czy serwer odpowiada", `<p>Otwórz ten adres w przeglądarce na tym komputerze:</p>${cmd(HEALTH)}
+      <p>Powinien pojawić się tekst z <code>"status":"ok"</code>. Jeśli strona się nie ładuje, poczekaj minutę albo uruchom komputer ponownie.</p>`],
+    ["Otwórz Looplane na komputerze", `<ol><li>Rozpakuj <code>Looplane-Windows-….zip</code> i uruchom <code>looplane.exe</code>.</li>
+      <li>Jeśli Windows ostrzega o nieznanym wydawcy: <b>Więcej informacji &gt; Uruchom mimo to</b>. Aplikacja nie ma płatnego certyfikatu.</li>
+      <li>Wybierz język i przeczytaj krótki samouczek. Na tym komputerze aplikacja łączy się z serwerem sama.</li></ol>`],
+    ["Połącz telefon", `<ol><li>Skopiuj <code>Looplane-….apk</code> na telefon, otwórz i pozwól na instalację z tego źródła, gdy Android zapyta.</li>
+      <li>Telefon i komputer muszą być w tej samej sieci Wi-Fi.</li>
+      <li>Na komputerze: <b>Ustawienia &gt; Sparuj telefon</b>.</li>
+      <li>Na telefonie: <b>Ustawienia &gt; Połącz z serwerem &gt; Zeskanuj kod QR</b>.</li></ol>
+      <p><b>Nikomu nie pokazuj kodu QR:</b> kto go zeskanuje, ma pełny dostęp do Twojej biblioteki.</p>`, "optional"],
+    ["Używaj poza domem", `<p>Domyślnie telefon łączy się z serwerem tylko w domowym Wi-Fi. Żeby działał wszędzie, zainstaluj darmową aplikację <b>Tailscale</b> na komputerze i telefonie, zaloguj się na to samo konto i sparuj telefon jeszcze raz.</p>
+      <p><b>Nigdy</b> nie otwieraj portu 5000 na routerze.</p>`, "optional"],
+    ["Gdzie są Twoje dane", `<ul><li>Muzyka, okładki, playlisty i historia: <code>Desktop\\music</code> (Pulpit) na Twoim komputerze. Hasło serwera jest tam w <code>config.json</code>. Obok powstaje codzienna kopia bazy biblioteki.</li>
+      <li>Kto może się połączyć: tylko urządzenia z Twojej sieci domowej lub Tailscale i tylko z hasłem (kodem QR).</li>
+      <li>Z czym łączy się serwer: ze stronami z muzyką i filmami, których przeszukujesz lub z których wklejasz linki (np. YouTube, SoundCloud, Spotify), z wyszukiwarką podcastów Apple i obserwowanymi kanałami, z wiki o wieżach z Roblox na fandom.com i raz w tygodniu z serwisem paczek Pythona, żeby zaktualizować narzędzia do pobierania. Te strony widzą Twój adres internetowy, tak jak przy przeglądarce.</li>
+      <li>Nie ma konta, a autorowi ani osobie, która dała Ci Looplane, nie są wysyłane żadne statystyki.</li></ul>`],
+    ["Aktualizacje i usuwanie", `<p><b>Aktualizacja telefonu:</b> włóż nowy APK do tutejszego folderu <code>dist</code>, potem w aplikacji: <b>Ustawienia &gt; Wersja aplikacji &gt; Zainstaluj</b>.</p>
+      <p><b>Aktualizacja aplikacji na komputerze:</b> zamknij Looplane i rozpakuj nowy ZIP w to samo miejsce.</p>
+      <p><b>Aktualizacja serwera:</b> rozpakuj nowy ZIP na ten folder, uruchom skrypt jeszcze raz i zrestartuj komputer.</p>
+      <p><b>Usunięcie serwera:</b> uruchom to w folderze serwera, zrestartuj komputer i usuń folder. <code>Desktop\\music</code> usuń tylko, jeśli chcesz skasować muzykę.</p>${cmd(REMOVE)}`],
+  ],
+},
+};
+
+// What was ticked is remembered in this browser, so a restart of the PC does not lose it.
+const store = {
+  get(key) { try { return JSON.parse(localStorage.getItem("looplane-guide-" + key)); } catch { return null; } },
+  set(key, value) { try { localStorage.setItem("looplane-guide-" + key, JSON.stringify(value)); } catch { /* private window */ } },
+};
+let lang = T[store.get("lang")] ? store.get("lang") : null;
+let done = Array.isArray(store.get("done")) ? store.get("done") : [];
+let open = null;
+const page = document.getElementById("page");
+
+function firstOpen() {
+  const count = T.en.steps.length;
+  for (let i = 0; i < count; i++) if (!done.includes(i)) return i;
+  return null;
+}
+
+function render() {
+  if (!lang) {
+    document.documentElement.lang = "en";
+    page.innerHTML = `<h1 style="text-align:center">Language / Idioma / Język</h1><div class="languages">` +
+      Object.entries(T).map(([code, t]) => `<button data-lang="${code}">${t.name}</button>`).join("") + `</div>`;
+    return;
+  }
+  const t = T[lang];
+  const next = firstOpen();
+  document.documentElement.lang = lang;
+  document.title = t.title;
+  page.innerHTML = `<div class="top"><div><h1>${t.title}</h1><div class="muted">${t.intro}</div></div><button data-act="lang">${t.lang}</button></div>
+    <div class="bar" role="progressbar" aria-valuemin="0" aria-valuemax="${t.steps.length}" aria-valuenow="${done.length}"><div style="width:${100 * done.length / t.steps.length}%"></div></div>
+    <div class="muted">${t.progress(done.length, t.steps.length)}</div>` +
+    t.steps.map(([title, body, optional], i) => {
+      const ticked = done.includes(i);
+      const reachable = ticked || i === next;
+      return `<section class="${ticked ? "done" : ""}">
+        <button class="head" data-open="${i}" aria-expanded="${open === i}" ${reachable ? "" : "disabled"}><span class="mark">${ticked ? "✓" : i + 1}</span>${title}</button>` +
+        (open === i ? `<div class="body">${body}${ticked ? "" : `<div class="actions"><button class="primary" data-done="${i}">${t.done}</button>` +
+          (optional ? `<button data-done="${i}">${t.skip}</button>` : "") + `</div>`}</div>` : "") + `</section>`;
+    }).join("") +
+    (next === null ? `<div class="finished">${t.finished}</div>` : "") +
+    `<div class="actions"><button data-act="again">${t.again}</button></div>`;
+  for (const button of page.querySelectorAll("[data-copy]")) button.textContent = t.copy;
+}
+
+page.addEventListener("click", event => {
+  const button = event.target.closest("button");
+  if (!button || button.disabled) return;
+  const data = button.dataset;
+  if (data.copy !== undefined) {
+    const code = button.previousElementSibling;
+    const fallback = () => { const range = document.createRange(); range.selectNodeContents(code); getSelection().removeAllRanges(); getSelection().addRange(range); };
+    if (navigator.clipboard) navigator.clipboard.writeText(data.copy).then(() => button.textContent = T[lang].copied, fallback);
+    else fallback();
+    return;
+  }
+  if (data.lang) { lang = data.lang; store.set("lang", lang); open = firstOpen(); }
+  else if (data.open !== undefined) open = open === +data.open ? null : +data.open;
+  else if (data.done !== undefined) {
+    if (!done.includes(+data.done)) done.push(+data.done);
+    store.set("done", done);
+    open = firstOpen();
+  } else if (data.act === "lang") lang = null;
+  else if (data.act === "again") { done = []; store.set("done", done); open = 0; scrollTo(0, 0); }
+  render();
+  if (data.done !== undefined) page.querySelector('[aria-expanded="true"]')?.scrollIntoView({ behavior: "smooth", block: "start" });
+});
+
+if (lang) open = firstOpen();
+render();
+</script>
+</body>
+</html>

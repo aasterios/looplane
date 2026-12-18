@@ -1,0 +1,2161 @@
+{
+  "@@locale": "en",
+  "cancel": "Cancel",
+  "save": "Save",
+  "delete": "Delete",
+  "download": "Download",
+  "more": "More",
+  "selectSeveral": "Select several",
+  "tryAgain": "Try again",
+  "downloadAll": "Download all",
+  "previous": "Previous",
+  "next": "Next",
+  "close": "Close",
+  "hide": "Hide",
+  "show": "Show",
+  "refresh": "Refresh",
+  "noServerConnection": "No connection to the server.",
+  "playAction": "Play",
+  "playAll": "Play all",
+  "createPlaylist": "Create playlist",
+  "keep": "Keep",
+  "stopSelecting": "Stop selecting",
+  "selectAll": "Select all",
+  "deselectAll": "Deselect all",
+  "addSongs": "Add songs",
+  "addToFavorites": "Add to Favorites",
+  "removeFromFavorites": "Remove from Favorites",
+  "queueTitle": "Queue",
+  "listeningHistory": "Listening history",
+  "podcasts": "Podcasts",
+  "deleteFromLibrary": "Delete from library",
+  "connectToServer": "Connect to server",
+  "pairPhone": "Pair a phone",
+  "rename": "Rename",
+  "playNext": "Play next",
+  "addToQueue": "Add to queue",
+  "allYears": "All years",
+  "downloadToPlaylist": "Download to playlist",
+  "whatToKeep": "What to keep on the phone",
+  "autoDownloadEpisodes": "Download new episodes automatically",
+  "stopFollowing": "Stop following",
+  "addPodcast": "Add podcast",
+  "syncLog": "Sync log",
+  "listenTime": "Listening time",
+  "mostPlayed": "Most played",
+  "shuffleOn": "Shuffle: on",
+  "towerMusicOffline": "Tower music needs a connection to the server.",
+  "searchMyself": "Search myself",
+  "findSong": "Find song",
+  "changeSong": "Change song",
+  "unknownSong": "Unknown song",
+  "musicHistory": "Music history",
+  "towerNothingFound": "Nothing found.",
+  "towerClear": "Clear",
+  "towerPlay": "Play",
+  "towerTryAgain": "Try again",
+  "towerAddToPlaylist": "Add to playlist",
+  "towerBack": "Back",
+  "couldNotFindSong": "Could not find this song.",
+  "playbackChannel": "Playback",
+  "settingsTitle": "Settings",
+  "languageTitle": "Language / Idioma / Język",
+  "backgroundPlayTitle": "Playing with the screen off",
+  "backgroundPlayText": "To keep music playing for hours without breaks, let Looplane run without battery limits. Android will ask about this in the next window.",
+  "notNow": "Not now",
+  "allow": "Allow",
+  "musicFolder": "Music folder",
+  "addOwnFiles": "Add your own files",
+  "addOwnFilesHint": "Drop MP3, M4A, FLAC… here. Looplane adds them to the library and sends them to your phone.",
+  "folderOpenFailed": "Couldn't open the folder.",
+  "libraryCounts": "Songs: {total}, on this device: {here}",
+  "@libraryCounts": {
+    "placeholders": {
+      "total": {
+        "type": "Object"
+      },
+      "here": {
+        "type": "Object"
+      }
+    }
+  },
+  "usedSpace": "Space used: {size} MB",
+  "@usedSpace": {
+    "placeholders": {
+      "size": {
+        "type": "Object"
+      }
+    }
+  },
+  "batteryUnlimited": "Background playback without battery limits",
+  "batteryOn": "On: Android won't stop the music with the screen off.",
+  "batteryOff": "Off: Android may stop long playback.",
+  "turnOn": "Turn on",
+  "appVersion": "App version",
+  "whatsNew": "What's new",
+  "whatsNewHint": "Changes in each version",
+  "serverOnline": "Connected to the server",
+  "serverUnreachable": "Server unreachable",
+  "serverRejectedToken": "The server rejected the token",
+  "serverChecking": "Checking the connection…",
+  "serverNotConnected": "Not connected to a server",
+  "serverNeeded": "Searching and downloading need a connection to the computer.",
+  "checkAgain": "Check again",
+  "changeServer": "Change server",
+  "pairPhoneHint": "Show a QR code to scan in Looplane on the phone",
+  "momentAgo": "just now",
+  "minutesAgo": "{minutes} min ago",
+  "@minutesAgo": {
+    "placeholders": {
+      "minutes": {
+        "type": "Object"
+      }
+    }
+  },
+  "hoursAgo": "{hours} h ago",
+  "@hoursAgo": {
+    "placeholders": {
+      "hours": {
+        "type": "Object"
+      }
+    }
+  },
+  "syncError": "Error: {error}",
+  "@syncError": {
+    "placeholders": {
+      "error": {
+        "type": "Object"
+      }
+    }
+  },
+  "syncWaitingWifi": "Changes are synced. Files will download when you're on Wi-⁠Fi.",
+  "syncLast": "Last: {when}",
+  "@syncLast": {
+    "placeholders": {
+      "when": {
+        "type": "Object"
+      }
+    }
+  },
+  "syncNever": "Not synced yet.",
+  "syncTitle": "Sync",
+  "syncNow": "Sync now",
+  "syncPendingCount": "Waiting to be sent: {count}",
+  "@syncPendingCount": {
+    "placeholders": {
+      "count": {
+        "type": "Object"
+      }
+    }
+  },
+  "syncPendingHint": "Changes made offline. They'll be sent when the server is reachable.",
+  "wifiOnly": "Download files on Wi-⁠Fi only",
+  "wifiOnlyHint": "On mobile data only the changes sync (no MP3 files).",
+  "syncLogHint": "What changed, conflicts and errors",
+  "wholeLibrary": "The whole library",
+  "onlySelectedCount": "Only selected playlists ({count}). The rest plays from the server when connected.",
+  "@onlySelectedCount": {
+    "placeholders": {
+      "count": {
+        "type": "Object"
+      }
+    }
+  },
+  "onlySelected": "Only selected playlists",
+  "onlySelectedHint": "Files outside them are removed from the phone (they stay on the server).",
+  "noPlaylistsStage": "You have no playlists yet. Creating playlists comes in stage 5.",
+  "logEmpty": "Nothing yet.",
+  "toolsUpdating": "The server is updating its tools (it waits for running downloads to finish).",
+  "toolsChecking": "Checking…",
+  "toolsOffline": "Shown when connected to the server.",
+  "toolsNeverChecked": "not checked yet",
+  "toolsCheckedAt": "checked {when}",
+  "@toolsCheckedAt": {
+    "placeholders": {
+      "when": {
+        "type": "Object"
+      }
+    }
+  },
+  "toolsSubtitle": "{versions}\nThey update every week; {when}.{result}",
+  "@toolsSubtitle": {
+    "placeholders": {
+      "versions": {
+        "type": "Object"
+      },
+      "when": {
+        "type": "Object"
+      },
+      "result": {
+        "type": "Object"
+      }
+    }
+  },
+  "toolsTitle": "Download tools",
+  "update": "Update",
+  "updateAvailable": "The computer has a new version of Looplane ({version}). You can install it in Settings.",
+  "@updateAvailable": {
+    "placeholders": {
+      "version": {
+        "type": "Object"
+      }
+    }
+  },
+  "allowInstall": "Allow installing",
+  "allowInstallText": "Android has to let Looplane install updates once. In the settings that open, turn on \"Allow from this source\" and come back here. The installation starts by itself.",
+  "openSettings": "Open settings",
+  "downloadingVersion": "Downloading version {version} ({size} MB)… {percent}",
+  "@downloadingVersion": {
+    "placeholders": {
+      "version": {
+        "type": "Object"
+      },
+      "size": {
+        "type": "Object"
+      },
+      "percent": {
+        "type": "Object"
+      }
+    }
+  },
+  "installedWithError": "Installed: {current}.\n{error}",
+  "@installedWithError": {
+    "placeholders": {
+      "current": {
+        "type": "Object"
+      },
+      "error": {
+        "type": "Object"
+      }
+    }
+  },
+  "installedChecking": "Installed: {current}. Checking the server…",
+  "@installedChecking": {
+    "placeholders": {
+      "current": {
+        "type": "Object"
+      }
+    }
+  },
+  "installedWillCheck": "Installed: {current}. I'll check once connected to the server.",
+  "@installedWillCheck": {
+    "placeholders": {
+      "current": {
+        "type": "Object"
+      }
+    }
+  },
+  "installedNoRelease": "Installed: {current}. The server has no installable version yet.",
+  "@installedNoRelease": {
+    "placeholders": {
+      "current": {
+        "type": "Object"
+      }
+    }
+  },
+  "installedAndServer": "Installed: {current}. On the server: {version}. Your music and settings stay.",
+  "@installedAndServer": {
+    "placeholders": {
+      "current": {
+        "type": "Object"
+      },
+      "version": {
+        "type": "Object"
+      }
+    }
+  },
+  "upToDate": "You have the latest version ({current}).",
+  "@upToDate": {
+    "placeholders": {
+      "current": {
+        "type": "Object"
+      }
+    }
+  },
+  "install": "Install",
+  "check": "Check",
+  "nextVersion": "In the next version",
+  "versionNumber": "Version {version}",
+  "@versionNumber": {
+    "placeholders": {
+      "version": {
+        "type": "Object"
+      }
+    }
+  },
+  "downloadsTooltip": "Downloads",
+  "nothingDownloading": "Nothing is downloading right now.",
+  "hideFailed": "Hide failed",
+  "clearHistoryTitle": "Clear the history?",
+  "clearHistoryText": "History and statistics are cleared only on this device. They stay complete on the server and on your other devices. Songs stay in the Library.",
+  "clear": "Clear",
+  "clearHistory": "Clear history",
+  "recentTab": "Recent",
+  "mostTab": "Most played",
+  "playedTimes": "played {count}×",
+  "@playedTimes": {
+    "placeholders": {
+      "count": {
+        "type": "Object"
+      }
+    }
+  },
+  "historyEmpty": "Songs you listen to will appear here (they count after 30 seconds).",
+  "todayAt": "today {time}",
+  "@todayAt": {
+    "placeholders": {
+      "time": {
+        "type": "Object"
+      }
+    }
+  },
+  "yesterdayAt": "yesterday {time}",
+  "@yesterdayAt": {
+    "placeholders": {
+      "time": {
+        "type": "Object"
+      }
+    }
+  },
+  "navLibrary": "Library",
+  "navDiscover": "Discover",
+  "navPlaylists": "Playlists",
+  "navStats": "Statistics",
+  "scanSummary": "Songs: {total}. New: {added}, changed: {updated}, removed: {removed}.",
+  "@scanSummary": {
+    "placeholders": {
+      "total": {
+        "type": "Object"
+      },
+      "added": {
+        "type": "Object"
+      },
+      "updated": {
+        "type": "Object"
+      },
+      "removed": {
+        "type": "Object"
+      }
+    }
+  },
+  "sort": "Sort",
+  "refreshAndSync": "Refresh and sync",
+  "searchLibraryHint": "Search the library",
+  "noSearchMatches": "Nothing matches the search.",
+  "trackCount": "{n, plural, one{1 song} other{{n} songs}}",
+  "@trackCount": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "songsLabel": "{n, plural, one{{n} song} other{{n} songs}}",
+  "@songsLabel": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "timesPlayed": "{n, plural, one{1 play} other{{n} plays}}",
+  "@timesPlayed": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "neverPlayed": "never played",
+  "libraryHintPhone": "Songs from the server download by themselves once the phone connects to it (Settings → Server).",
+  "libraryHintPc": "Looplane reads the files in the server's folder.",
+  "libraryEmpty": "You have no songs yet. Go to Search to add something.",
+  "libraryFolderHint": "{hint}\nFolder: {folder}",
+  "@libraryFolderHint": {
+    "placeholders": {
+      "hint": {
+        "type": "Object"
+      },
+      "folder": {
+        "type": "Object"
+      }
+    }
+  },
+  "shuffle": "Shuffle",
+  "fullPlayer": "Full player",
+  "addToLibraryOnline": "Add to Library (online)",
+  "downloadToLibrary": "Download to Library",
+  "endlessOnLong": "Endless play: on (after the queue, random songs from the playlist or library)",
+  "endlessOff": "Endless play: off",
+  "endlessTurnedOff": "Endless play: off.",
+  "endlessTurnedOn": "Endless play: when the queue ends, it goes on with random songs from this playlist or library.",
+  "sleepTimer": "Sleep timer",
+  "sleepMinutes": "{n} minutes",
+  "@sleepMinutes": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "sleepHours": "{hours, plural, =1{1 hour} other{{text} hours}}",
+  "@sleepHours": {
+    "placeholders": {
+      "hours": {
+        "type": "num"
+      },
+      "text": {
+        "type": "String"
+      }
+    }
+  },
+  "afterThisSong": "After this song",
+  "sleepOff": "Turn the timer off",
+  "sleepTurnedOff": "Sleep timer turned off.",
+  "sleepAfterSong": "The music will stop after this song.",
+  "sleepInMinutes": "The music fades out in {minutes} min (the last 10 seconds fade).",
+  "@sleepInMinutes": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "sleepAfterShort": "after song",
+  "sleepTimerLeft": "Sleep timer: {left}",
+  "@sleepTimerLeft": {
+    "placeholders": {
+      "left": {
+        "type": "Object"
+      }
+    }
+  },
+  "playbackSpeed": "Playback speed (long recordings)",
+  "saveQueueTitle": "Save the queue as a playlist",
+  "savedPlaylist": "Saved \"{name}\" ({count}).",
+  "@savedPlaylist": {
+    "placeholders": {
+      "name": {
+        "type": "Object"
+      },
+      "count": {
+        "type": "Object"
+      }
+    }
+  },
+  "collapse": "Collapse",
+  "nothingPlaying": "Nothing is playing.",
+  "inTowers": "In towers",
+  "nextUpPrefix": "Next: ",
+  "pause": "Pause",
+  "shuffleOff": "Shuffle: off",
+  "repeatOff": "Repeat: off",
+  "repeatAll": "Repeat: all",
+  "repeatOne": "Repeat: one song",
+  "unmute": "Turn sound on",
+  "mute": "Mute",
+  "maxVolume": "Loudest",
+  "newPlaylist": "New playlist",
+  "onDeviceCount": "{count} · {here} of {total} on this device",
+  "@onDeviceCount": {
+    "placeholders": {
+      "count": {
+        "type": "Object"
+      },
+      "here": {
+        "type": "Object"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "historySubtitle": "Recently and most played",
+  "podcastsSubtitle": "Followed podcasts and their episodes",
+  "noPlaylists": "You have no playlists yet.\nCreate the first with the button below, or hold songs in the Library and choose \"Add to playlist\".",
+  "removeFilesText": "I'll delete the files of \"{name}\" from this device. Songs from other downloaded playlists stay; the Library and the playlist don't change.",
+  "@removeFilesText": {
+    "placeholders": {
+      "name": {
+        "type": "Object"
+      }
+    }
+  },
+  "copyMade": "Made a copy of \"{name}\".",
+  "@copyMade": {
+    "placeholders": {
+      "name": {
+        "type": "Object"
+      }
+    }
+  },
+  "deletePlaylistTitle": "Delete the playlist?",
+  "deletePlaylistText": "The playlist \"{name}\" will disappear from all devices. The songs stay in the Library.",
+  "@deletePlaylistText": {
+    "placeholders": {
+      "name": {
+        "type": "Object"
+      }
+    }
+  },
+  "playlistDeleted": "Deleted the playlist \"{name}\".",
+  "@playlistDeleted": {
+    "placeholders": {
+      "name": {
+        "type": "Object"
+      }
+    }
+  },
+  "makeCopy": "Make a copy",
+  "removeFromDevice": "Remove from device",
+  "deletePlaylist": "Delete playlist",
+  "addedSongs": "Added {count}.",
+  "@addedSongs": {
+    "placeholders": {
+      "count": {
+        "type": "Object"
+      }
+    }
+  },
+  "songAlreadyInThis": "The song is already in this playlist.",
+  "allAlreadyInThis": "All of them are already in this playlist.",
+  "removedFromPlaylist": "Removed from the playlist: {count}.",
+  "@removedFromPlaylist": {
+    "placeholders": {
+      "count": {
+        "type": "Object"
+      }
+    }
+  },
+  "undo": "Undo",
+  "playlistGone": "This playlist was deleted.",
+  "removeFromPlaylist": "Remove from playlist",
+  "noFavorites": "You have no favorites yet. Add them with the heart in the player or from the ⋮ menu of a song.",
+  "playlistEmpty": "The playlist is empty.",
+  "addedOn": "added {date}",
+  "@addedOn": {
+    "placeholders": {
+      "date": {
+        "type": "Object"
+      }
+    }
+  },
+  "episodeCount": "{n, plural, one{1 episode} other{{n} episodes}}",
+  "@episodeCount": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "podcastsNeedServer": "Podcasts live on the server. Connect to it to manage them.\nDownloaded episodes are in the Library even offline.",
+  "noPodcasts": "You don't follow any podcast yet.\nAdd one by name or by its RSS feed address.",
+  "downloadedCount": "downloaded: {count}",
+  "@downloadedCount": {
+    "placeholders": {
+      "count": {
+        "type": "Object"
+      }
+    }
+  },
+  "latestOn": "latest {date}",
+  "@latestOn": {
+    "placeholders": {
+      "date": {
+        "type": "Object"
+      }
+    }
+  },
+  "autoDownloads": "New episodes download by themselves",
+  "followingDownloading": "You're following \"{title}\". The newest episode is downloading.",
+  "@followingDownloading": {
+    "placeholders": {
+      "title": {
+        "type": "Object"
+      }
+    }
+  },
+  "following": "You're following \"{title}\".",
+  "@following": {
+    "placeholders": {
+      "title": {
+        "type": "Object"
+      }
+    }
+  },
+  "podcastHint": "Podcast name or RSS address",
+  "paste": "Paste",
+  "checksHourly": "The server checks the feed every hour",
+  "followFeed": "Follow this feed",
+  "nothingFoundPodcast": "I found nothing. Try another name or paste the RSS address.",
+  "follow": "Follow",
+  "noNewEpisodes": "No new episodes.",
+  "newEpisodes": "New episodes: {count}.",
+  "@newEpisodes": {
+    "placeholders": {
+      "count": {
+        "type": "Object"
+      }
+    }
+  },
+  "unfollowTitle": "Stop following?",
+  "unfollowText": "\"{title}\" won't be checked any more. Downloaded episodes stay in the Library.",
+  "@unfollowText": {
+    "placeholders": {
+      "title": {
+        "type": "Object"
+      }
+    }
+  },
+  "episodeNotHere": "The episode hasn't reached this device yet. Wait for the sync.",
+  "checkEpisodes": "Check for new episodes",
+  "rssCopied": "RSS address copied.",
+  "copyRss": "Copy RSS address",
+  "episodesDownloaded": "{episodes} · downloaded: {downloaded}",
+  "@episodesDownloaded": {
+    "placeholders": {
+      "episodes": {
+        "type": "Object"
+      },
+      "downloaded": {
+        "type": "Object"
+      }
+    }
+  },
+  "lastCheck": "Last check: {error}",
+  "@lastCheck": {
+    "placeholders": {
+      "error": {
+        "type": "Object"
+      }
+    }
+  },
+  "serverDownloading": "The server is already downloading it",
+  "saveAsPlaylist": "Save as playlist",
+  "queueEmpty": "The queue is empty.",
+  "radioNeedsServer": "Radio only works with a connection to the server.",
+  "downloadingSee": "Downloading {count}. Progress shows next to each song and in the Search tab.",
+  "@downloadingSee": {
+    "placeholders": {
+      "count": {
+        "type": "Object"
+      }
+    }
+  },
+  "similarSongs": "Similar songs",
+  "noSimilar": "I found no similar songs.",
+  "basedOn": "Based on: {title}",
+  "@basedOn": {
+    "placeholders": {
+      "title": {
+        "type": "Object"
+      }
+    }
+  },
+  "radioCount": "{count} from YouTube Music, {missing} to download",
+  "@radioCount": {
+    "placeholders": {
+      "count": {
+        "type": "Object"
+      },
+      "missing": {
+        "type": "Object"
+      }
+    }
+  },
+  "searchHintMusic": "Search for songs on YouTube Music",
+  "searchSourceVideos": "YouTube: videos and podcasts",
+  "searchHintVideos": "Search for videos and podcasts on YouTube",
+  "searchHintSoundcloud": "Search SoundCloud",
+  "searchHintSpotify": "Paste a link to a Spotify song, playlist or album",
+  "searchNothing": "I found nothing.",
+  "searchFailed": "The search failed.",
+  "clipboardEmpty": "The clipboard is empty.",
+  "linkSent": "Link sent to the server.",
+  "downloadingCount": "Downloading {count}.",
+  "@downloadingCount": {
+    "placeholders": {
+      "count": {
+        "type": "Object"
+      }
+    }
+  },
+  "downloadingCountTo": "Downloading {count} to \"{name}\".",
+  "@downloadingCountTo": {
+    "placeholders": {
+      "count": {
+        "type": "Object"
+      },
+      "name": {
+        "type": "Object"
+      }
+    }
+  },
+  "addedTo": "Added to \"{name}\": {count}.",
+  "@addedTo": {
+    "placeholders": {
+      "name": {
+        "type": "Object"
+      },
+      "count": {
+        "type": "Object"
+      }
+    }
+  },
+  "pickedInLibrary": "The selected songs are already in the Library.",
+  "pickedInPlaylist": "The selected songs are already in \"{name}\".",
+  "@pickedInPlaylist": {
+    "placeholders": {
+      "name": {
+        "type": "Object"
+      }
+    }
+  },
+  "addingOnlineLibrary": "Adding online to the Library: {count}…",
+  "@addingOnlineLibrary": {
+    "placeholders": {
+      "count": {
+        "type": "Object"
+      }
+    }
+  },
+  "addingOnlineTo": "Adding online to \"{name}\": {count}…",
+  "@addingOnlineTo": {
+    "placeholders": {
+      "name": {
+        "type": "Object"
+      },
+      "count": {
+        "type": "Object"
+      }
+    }
+  },
+  "selectedCount": "Selected: {count}",
+  "@selectedCount": {
+    "placeholders": {
+      "count": {
+        "type": "Object"
+      }
+    }
+  },
+  "addPickedToLibrary": "Add the selected to the Library (online, no download)",
+  "addPickedToPlaylist": "Add the selected to a playlist (online, no download)",
+  "downloadPickedToPlaylist": "Download the selected to a playlist",
+  "downloadPicked": "Download the selected",
+  "clearSearch": "Clear",
+  "pasteLink": "Paste link",
+  "spotifyCollection": "Spotify playlist or album",
+  "spotifyLink": "Spotify link",
+  "linkWord": "Link",
+  "spotifyCollectionText": "From Spotify I only take the list of titles and artists. I'll find each song on YouTube Music; before downloading anything, I'll show you the matches to check.",
+  "spotifyTrackText": "From Spotify I only take the title and artist. I'll find the song on YouTube Music and show you the match to confirm.",
+  "otherLinkText": "The server will download the song from this link: YouTube, SoundCloud or another site that yt-dlp supports (e.g. Mixcloud, Vimeo). Looplane doesn't handle sites with bot protection (Newgrounds, Bandcamp) or with DRM.",
+  "showSongs": "Show songs",
+  "findAndMatch": "Find and match",
+  "spotifyNoSearch": "Spotify can't be searched without an API key. In Spotify, copy the link to a song, playlist or album (Share → Copy link) and paste it here.",
+  "searchPrompt": "Type a title or artist.\nYou can also paste a link.",
+  "listeningNeedsServer": "Listening online needs a connection to the server.",
+  "willPlayNextHit": "Will play next: {title}",
+  "@willPlayNextHit": {
+    "placeholders": {
+      "title": {
+        "type": "Object"
+      }
+    }
+  },
+  "loadingTitle": "Loading \"{title}\"…",
+  "@loadingTitle": {
+    "placeholders": {
+      "title": {
+        "type": "Object"
+      }
+    }
+  },
+  "inLibraryNotDownloaded": "In the Library online (not downloaded)",
+  "inLibraryOnline": "In the Library (online)",
+  "inLibrary": "In the Library",
+  "alreadyInLibraryOnline": "The song is already in the Library (online).",
+  "alreadyInLibrary": "The song is already in the Library.",
+  "addToLibraryNoDownload": "Add to Library (online, no download)",
+  "addToAPlaylistOnline": "Add to a playlist… (online)",
+  "addToNamedOnline": "Add to \"{name}\" (online)",
+  "@addToNamedOnline": {
+    "placeholders": {
+      "name": {
+        "type": "Object"
+      }
+    }
+  },
+  "playlistGoneNamed": "The playlist \"{name}\" no longer exists.",
+  "@playlistGoneNamed": {
+    "placeholders": {
+      "name": {
+        "type": "Object"
+      }
+    }
+  },
+  "addedHit": "Added to \"{name}\": {title}",
+  "@addedHit": {
+    "placeholders": {
+      "name": {
+        "type": "Object"
+      },
+      "title": {
+        "type": "Object"
+      }
+    }
+  },
+  "songInPlaylistNamed": "The song is already in the playlist \"{name}\".",
+  "@songInPlaylistNamed": {
+    "placeholders": {
+      "name": {
+        "type": "Object"
+      }
+    }
+  },
+  "isOn": "It's in \"{name}\"",
+  "@isOn": {
+    "placeholders": {
+      "name": {
+        "type": "Object"
+      }
+    }
+  },
+  "listenOnline": "Listen online",
+  "addingPlaylistTitle": "Add to playlist",
+  "choosePlaylistForClicks": "Choose a playlist: every song you click goes into it",
+  "choosePlaylistTooltip": "The playlist buttons next to results (online and with download) then add straight to it",
+  "addingToNamed": "Adding to playlist: {name}",
+  "@addingToNamed": {
+    "placeholders": {
+      "name": {
+        "type": "Object"
+      }
+    }
+  },
+  "changePlaylist": "Change playlist",
+  "stopAddingToPlaylist": "Don't add to a playlist",
+  "willGoTo": "Will go to \"{name}\"",
+  "@willGoTo": {
+    "placeholders": {
+      "name": {
+        "type": "Object"
+      }
+    }
+  },
+  "addToPlaylistDots": "Add to playlist…",
+  "downloadToPlaylistDots": "Download to playlist…",
+  "addToNamed": "Add to \"{name}\"",
+  "@addToNamed": {
+    "placeholders": {
+      "name": {
+        "type": "Object"
+      }
+    }
+  },
+  "downloadToNamed": "Download to \"{name}\"",
+  "@downloadToNamed": {
+    "placeholders": {
+      "name": {
+        "type": "Object"
+      }
+    }
+  },
+  "downloadedInLibrary": "Downloaded, in the Library",
+  "retryDownload": "Retry download ({error})",
+  "@retryDownload": {
+    "placeholders": {
+      "error": {
+        "type": "Object"
+      }
+    }
+  },
+  "didNotWork": "it didn't work",
+  "downloadOnlineOnly": "Download (online only now)",
+  "downloadToDevice": "Download to this device",
+  "addAndDownload": "Add to Library and download",
+  "spotifyReading": "Reading from Spotify and searching YouTube Music…",
+  "spotifySong": "Song from Spotify",
+  "isThisTheSong": "Is this the song? Choose the version to download:",
+  "notOnYtMusic": "I didn't find this song on YouTube Music.",
+  "matchSure": "Sure match",
+  "matchPossible": "Possible match",
+  "matchWeak": "Weak match",
+  "onlineOnly": "Searching and adding only work online.",
+  "serverRejectsDevice": "The server no longer accepts this device. Connect it again.",
+  "connectToSearch": "To search and add music, connect this device to the server on your computer.",
+  "serverConnected": "Connected to the server.",
+  "noServerOnThisPc": "I found no server on this computer. Is it running?",
+  "scanInstructions": "On the computer open Looplane → Settings → \"Pair a phone\" and scan the code shown.",
+  "scanQr": "Scan QR code",
+  "orTypeManually": "Or type it in",
+  "connectLocal": "Connect to the server on this computer",
+  "serverAddress": "Server address",
+  "addressExample": "e.g. 192.168.1.20:5000",
+  "connect": "Connect",
+  "notLooplaneCode": "This isn't a Looplane code.",
+  "scanFromComputer": "Scan the code from the computer",
+  "noCameraAccess": "Looplane has no access to the camera. Allow it in Android settings.",
+  "cameraError": "The camera isn't working: {error}",
+  "@cameraError": {
+    "placeholders": {
+      "error": {
+        "type": "Object"
+      }
+    }
+  },
+  "noLanAddress": "I found no address of this computer on the home network. Check that the server is running and the computer is connected.",
+  "onPhoneDo": "On the phone: Settings → Connect to server → Scan QR code.",
+  "tailscaleAddress": "Address (Tailscale): {address}",
+  "@tailscaleAddress": {
+    "placeholders": {
+      "address": {
+        "type": "Object"
+      }
+    }
+  },
+  "homeAddress": "Home address: {address}",
+  "@homeAddress": {
+    "placeholders": {
+      "address": {
+        "type": "Object"
+      }
+    }
+  },
+  "awayAddress": "Away from home (Tailscale): {addresses}",
+  "@awayAddress": {
+    "placeholders": {
+      "addresses": {
+        "type": "Object"
+      }
+    }
+  },
+  "noAwayAccess": "Away from home the phone won't reach the server. To make it work, install Tailscale (see the README) and pair the phone again.",
+  "hideToken": "Hide token",
+  "showToken": "Show token",
+  "copyToken": "Copy token",
+  "tokenCopied": "Token copied.",
+  "qrWarning": "The code gives full access to your music. Don't show it to others.",
+  "downloadingSongsNumber": "Downloading {n, plural, one{1 song} other{{n} songs}}.",
+  "@downloadingSongsNumber": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "downloadingIntoPlaylist": "Downloading {n, plural, one{1 song} other{{n} songs}}. The playlist \"{name}\" will fill up as the server downloads them.",
+  "@downloadingIntoPlaylist": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      },
+      "name": {
+        "type": "Object"
+      }
+    }
+  },
+  "chooseVersion": "Choose a version: {title}",
+  "@chooseVersion": {
+    "placeholders": {
+      "title": {
+        "type": "Object"
+      }
+    }
+  },
+  "spotifyImport": "Import from Spotify",
+  "spotifyReadingList": "Reading the list of songs from Spotify…",
+  "createNamedPlaylist": "Create the playlist \"{name}\"",
+  "@createNamedPlaylist": {
+    "placeholders": {
+      "name": {
+        "type": "Object"
+      }
+    }
+  },
+  "downloadSelectedCount": "Download selected ({count})",
+  "@downloadSelectedCount": {
+    "placeholders": {
+      "count": {
+        "type": "Object"
+      }
+    }
+  },
+  "albumWord": "Album",
+  "playlistWord": "Playlist",
+  "searchingYtMusic": "Searching YouTube Music: {matched} of {total}…",
+  "@searchingYtMusic": {
+    "placeholders": {
+      "matched": {
+        "type": "Object"
+      },
+      "total": {
+        "type": "Object"
+      }
+    }
+  },
+  "matchedSummary": "{n, plural, one{1 song} other{{n} songs}}. Sure matches are selected; check the rest.",
+  "@matchedSummary": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "notFoundYtMusic": "Not found on YouTube Music",
+  "alreadyThere": "Already in the Library",
+  "otherVersion": "Other version",
+  "timeByWeekday": "When you listen",
+  "timeByWeekdayDetail": "Day of the week × hour, listening time",
+  "noHistory": "There is no listening history yet.",
+  "noHistoryDetail": "Statistics appear once you listen to something on this device or on the phone.",
+  "noListening": "nothing played",
+  "nothingThatDay": "Nothing played that day.",
+  "previousDay": "Previous day",
+  "nextDay": "Next day",
+  "previousMonth": "Previous month",
+  "nextMonth": "Next month",
+  "hoursOfDay": "Hours of this day",
+  "clickDay": "Click a day to see what played then",
+  "clickMonth": "Pick a month",
+  "calendar": "Calendar",
+  "songsTab": "Songs",
+  "artistsTab": "Artists",
+  "allTime": "All time",
+  "earlier": "Earlier",
+  "later": "Later",
+  "allArtists": "All artists",
+  "artistNothing": "Nothing by this artist played in this period.",
+  "nothingCounted": "No song played longer than 30 s in this period, so nothing counts as a play.",
+  "showMore": "Show more",
+  "playArtist": "Play the artist's songs",
+  "songDeleted": "Song deleted from the library",
+  "playsLabel": "Songs played",
+  "distinctSongs": "different: {count}",
+  "@distinctSongs": {
+    "placeholders": {
+      "count": {
+        "type": "Object"
+      }
+    }
+  },
+  "librarySongs": "Songs in the library",
+  "withAppFor": "With Looplane for",
+  "elapsedAgo": "{time} ago",
+  "@elapsedAgo": {
+    "placeholders": {
+      "time": {
+        "type": "Object"
+      }
+    }
+  },
+  "unknownDate": "unknown",
+  "addedToLibraryLabel": "Added to the library",
+  "playsRow": "Plays",
+  "lastPlayed": "Last played",
+  "notYet": "not yet",
+  "inPlaylists": "In playlists",
+  "addedValue": "added {date}",
+  "@addedValue": {
+    "placeholders": {
+      "date": {
+        "type": "Object"
+      }
+    }
+  },
+  "towersFresh": "Fresh, checked a moment ago",
+  "refreshingWiki": "Refreshing from the wiki… Come back in a few minutes.",
+  "refreshFromWiki": "Refresh from the wiki",
+  "noTowers": "No towers copied from the wiki yet.",
+  "serverCopiesWiki": "The server copies the wiki in the background. Try again in a few minutes.",
+  "towerOrSong": "Tower or song",
+  "towerSearchPrompt": "Type a tower name, acronym, artist or song.",
+  "nothingInTowers": "Nothing found in the towers.",
+  "towersHeader": "Towers",
+  "musicInTowers": "Music in towers",
+  "towerMusic": "Tower music",
+  "searchInTowers": "Search in towers",
+  "searchInTowersHint": "Tower names and floor music",
+  "towerCount": "{n, plural, one{{n} tower} other{{n} towers}}",
+  "@towerCount": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "noTowersCopied": "No towers copied from the wiki yet",
+  "asOf": "as of {date}",
+  "@asOf": {
+    "placeholders": {
+      "date": {
+        "type": "Object"
+      }
+    }
+  },
+  "mapView": "Map",
+  "listView": "List",
+  "towerWord": "Tower",
+  "floorsUnknown": "{floors} floors",
+  "@floorsUnknown": {
+    "placeholders": {
+      "floors": {
+        "type": "Object"
+      }
+    }
+  },
+  "ringSelect": " · ★ Ring Select",
+  "noRealmBefore": "No realm before",
+  "noRealmAfter": "No realm after",
+  "backToRealm": "Back to {group} · {title}",
+  "@backToRealm": {
+    "placeholders": {
+      "group": {
+        "type": "Object"
+      },
+      "title": {
+        "type": "Object"
+      }
+    }
+  },
+  "onToRealm": "On to {group} · {title}",
+  "@onToRealm": {
+    "placeholders": {
+      "group": {
+        "type": "Object"
+      },
+      "title": {
+        "type": "Object"
+      }
+    }
+  },
+  "subrealm": "Subrealm: {title}",
+  "@subrealm": {
+    "placeholders": {
+      "title": {
+        "type": "Object"
+      }
+    }
+  },
+  "songNotHere": "This song isn't on this device. Connect to the server to listen to it.",
+  "playlistNameHint": "Playlist name",
+  "newPlaylistDots": "New playlist…",
+  "addCountToPlaylist": "Add {count} to a playlist",
+  "@addCountToPlaylist": {
+    "placeholders": {
+      "count": {
+        "type": "Object"
+      }
+    }
+  },
+  "createdPlaylist": "Created \"{name}\" ({count}).",
+  "@createdPlaylist": {
+    "placeholders": {
+      "name": {
+        "type": "Object"
+      },
+      "count": {
+        "type": "Object"
+      }
+    }
+  },
+  "skippedAlready": " Skipped {count}: already there.",
+  "@skippedAlready": {
+    "placeholders": {
+      "count": {
+        "type": "Object"
+      }
+    }
+  },
+  "addedCountTo": "Added {count} to \"{name}\".{skipped}",
+  "@addedCountTo": {
+    "placeholders": {
+      "count": {
+        "type": "Object"
+      },
+      "name": {
+        "type": "Object"
+      },
+      "skipped": {
+        "type": "Object"
+      }
+    }
+  },
+  "songAlreadyOn": "The song is already in the playlist \"{name}\".",
+  "@songAlreadyOn": {
+    "placeholders": {
+      "name": {
+        "type": "Object"
+      }
+    }
+  },
+  "allAlreadyOn": "All of them are already in \"{name}\".",
+  "@allAlreadyOn": {
+    "placeholders": {
+      "name": {
+        "type": "Object"
+      }
+    }
+  },
+  "deleteFromLibraryTitle": "Delete from the library?",
+  "deleteFromLibraryText": "{what} will disappear from the server, all devices and all playlists. This can't be undone, but you can download it again later.",
+  "@deleteFromLibraryText": {
+    "placeholders": {
+      "what": {
+        "type": "Object"
+      }
+    }
+  },
+  "deleteCount": "Delete {count}",
+  "@deleteCount": {
+    "placeholders": {
+      "count": {
+        "type": "Object"
+      }
+    }
+  },
+  "serverWillLearn": " The server will learn about it once connected.",
+  "deletedWhat": "Deleted: {what}.{note}",
+  "@deletedWhat": {
+    "placeholders": {
+      "what": {
+        "type": "Object"
+      },
+      "note": {
+        "type": "Object"
+      }
+    }
+  },
+  "willPlayNext": "Will play next: {what}",
+  "@willPlayNext": {
+    "placeholders": {
+      "what": {
+        "type": "Object"
+      }
+    }
+  },
+  "addedToQueue": "Added to the queue: {what}",
+  "@addedToQueue": {
+    "placeholders": {
+      "what": {
+        "type": "Object"
+      }
+    }
+  },
+  "addedToFavorites": "Added to Favorites: {what}",
+  "@addedToFavorites": {
+    "placeholders": {
+      "what": {
+        "type": "Object"
+      }
+    }
+  },
+  "removedFromFavorites": "Removed from Favorites: {what}",
+  "@removedFromFavorites": {
+    "placeholders": {
+      "what": {
+        "type": "Object"
+      }
+    }
+  },
+  "downloadingTitle": "Downloading \"{title}\"…",
+  "@downloadingTitle": {
+    "placeholders": {
+      "title": {
+        "type": "Object"
+      }
+    }
+  },
+  "similarRadio": "Similar songs (radio)",
+  "songStats": "Song statistics",
+  "onlineOnlyNow": "Online only for now",
+  "removeFromThisPlaylist": "Remove from this playlist",
+  "onlineSong": "Online song: not downloaded, the server streams it from the internet when you listen",
+  "notOnDevice": "Not on this device (plays from the server)",
+  "selectedColon": "Selected: {count}",
+  "@selectedColon": {
+    "placeholders": {
+      "count": {
+        "type": "Object"
+      }
+    }
+  },
+  "playShuffled": "Play shuffled",
+  "playNextMany": "Play next",
+  "refreshSyncServer": "Refresh (sync with the server)",
+  "offlineShowing": "No connection to the server. Showing what's on this device.",
+  "wholePlaylistHere": "The whole playlist is on this device",
+  "downloadingFiles": "Downloading files…",
+  "downloadPlaylist": "Download the whole playlist (missing: {count}, {size})",
+  "@downloadPlaylist": {
+    "placeholders": {
+      "count": {
+        "type": "Object"
+      },
+      "size": {
+        "type": "Object"
+      }
+    }
+  },
+  "willDownloadLater": "No connection to the server. I'll download \"{name}\" when it's back.",
+  "@willDownloadLater": {
+    "placeholders": {
+      "name": {
+        "type": "Object"
+      }
+    }
+  },
+  "downloadingNamed": "Downloading \"{name}\": {what}.",
+  "@downloadingNamed": {
+    "placeholders": {
+      "name": {
+        "type": "Object"
+      },
+      "what": {
+        "type": "Object"
+      }
+    }
+  },
+  "willDownloadWifi": "I'll download \"{name}\" on Wi-⁠Fi (Settings has downloading on Wi-⁠Fi only).",
+  "@willDownloadWifi": {
+    "placeholders": {
+      "name": {
+        "type": "Object"
+      }
+    }
+  },
+  "addToNamedTitle": "Add to \"{title}\"",
+  "@addToNamedTitle": {
+    "placeholders": {
+      "title": {
+        "type": "Object"
+      }
+    }
+  },
+  "add": "Add",
+  "addCount": "Add {count}",
+  "@addCount": {
+    "placeholders": {
+      "count": {
+        "type": "Object"
+      }
+    }
+  },
+  "selectAllCount": "Select all ({count})",
+  "@selectAllCount": {
+    "placeholders": {
+      "count": {
+        "type": "Object"
+      }
+    }
+  },
+  "selectAllFound": "Select all found ({count})",
+  "@selectAllFound": {
+    "placeholders": {
+      "count": {
+        "type": "Object"
+      }
+    }
+  },
+  "alreadyOnPlaylist": "already in the playlist",
+  "addCountSongs": "Add {count}",
+  "@addCountSongs": {
+    "placeholders": {
+      "count": {
+        "type": "Object"
+      }
+    }
+  },
+  "changingNeedsServer": "Changing a song needs a connection to the server.",
+  "foundASong": "Found a song",
+  "foundOf": "Found {found} of {asked}",
+  "@foundOf": {
+    "placeholders": {
+      "found": {
+        "type": "Object"
+      },
+      "asked": {
+        "type": "Object"
+      }
+    }
+  },
+  "searchMyselfButton": "Search myself",
+  "loadingPreview": "Loading \"{title}\"…",
+  "@loadingPreview": {
+    "placeholders": {
+      "title": {
+        "type": "Object"
+      }
+    }
+  },
+  "playlistWithSongs": "Playlist \"{name}\": {count}",
+  "@playlistWithSongs": {
+    "placeholders": {
+      "name": {
+        "type": "Object"
+      },
+      "count": {
+        "type": "Object"
+      }
+    }
+  },
+  "playlistSongsCount": "{n, plural, one{1 song} other{{n} songs}}",
+  "@playlistSongsCount": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "addSongsToPlaylistTitle": "{n, plural, one{Add 1 song to a playlist} other{Add {n} songs to a playlist}}",
+  "@addSongsToPlaylistTitle": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "addingSongsTo": "{n, plural, one{Adding 1 song to \"{name}\"} other{Adding {n} songs to \"{name}\"}}",
+  "@addingSongsTo": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      },
+      "name": {
+        "type": "Object"
+      }
+    }
+  },
+  "downloadHitsTitle": "Download {n, plural, one{1 song} other{{n} songs}}{size}?",
+  "@downloadHitsTitle": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      },
+      "size": {
+        "type": "Object"
+      }
+    }
+  },
+  "aboutMb": " (about {mb} MB)",
+  "@aboutMb": {
+    "placeholders": {
+      "mb": {
+        "type": "Object"
+      }
+    }
+  },
+  "findThem": "Find them",
+  "couldNotFindSongs": "Could not find these songs.",
+  "inTowersTitle": "In towers · {title}",
+  "@inTowersTitle": {
+    "placeholders": {
+      "title": {
+        "type": "Object"
+      }
+    }
+  },
+  "playsInNoTower": "This song plays in no tower.",
+  "inTowersCount": "In towers: {count}",
+  "@inTowersCount": {
+    "placeholders": {
+      "count": {
+        "type": "Object"
+      }
+    }
+  },
+  "songsPicked": "{n, plural, one{{n} song picked} other{{n} songs picked}}",
+  "@songsPicked": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "changeTheSong": "Change the song",
+  "pickerHint": "Artist - title, or a YouTube link",
+  "towerSearchFailed": "Search failed: {error}",
+  "@towerSearchFailed": {
+    "placeholders": {
+      "error": {
+        "type": "Object"
+      }
+    }
+  },
+  "builtBy": "Built by {names}",
+  "@builtBy": {
+    "placeholders": {
+      "names": {
+        "type": "Object"
+      }
+    }
+  },
+  "pageGone": "This page is gone from the wiki.",
+  "noTowerMusic": "The wiki lists no music for this tower.",
+  "earlierMusicSongs": "Earlier music ({section} · {n, plural, one{{n} song} other{{n} songs}})",
+  "@earlierMusicSongs": {
+    "placeholders": {
+      "section": {
+        "type": "Object"
+      },
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "notesWord": "notes",
+  "linkUnavailable": "the wiki link is unavailable",
+  "linkDead": "the wiki link no longer works",
+  "linkNone": "no link on the wiki",
+  "wikiUnknownSong": "The wiki does not know this song yet.",
+  "historyLoadFailed": "Could not load the history from the wiki. Try again later.",
+  "readingHistory": "Reading the page history…",
+  "versionsRead": "{count} page versions read",
+  "@versionsRead": {
+    "placeholders": {
+      "count": {
+        "type": "Object"
+      }
+    }
+  },
+  "historySlow": "Long pages can take a minute.",
+  "noHistoryMusic": "The page history has no floor music.",
+  "musicHistoryTitle": "Music history · {title}",
+  "@musicHistoryTitle": {
+    "placeholders": {
+      "title": {
+        "type": "Object"
+      }
+    }
+  },
+  "towerListenOnline": "Listen online",
+  "notFromWiki": "Not from the wiki: found by searching YouTube",
+  "notFromWikiShort": "YouTube · not from the wiki",
+  "noWikiMusic": "no music on the wiki",
+  "goneFromWiki": "gone from the wiki",
+  "monthAbbr": "Jan,Feb,Mar,Apr,May,Jun,Jul,Aug,Sep,Oct,Nov,Dec",
+  "shortDateFormat": "{month} {day}, {year}",
+  "@shortDateFormat": {
+    "placeholders": {
+      "month": {
+        "type": "Object"
+      },
+      "day": {
+        "type": "int"
+      },
+      "year": {
+        "type": "int"
+      }
+    }
+  },
+  "otherMusicNarrow": "Other music ({count})",
+  "@otherMusicNarrow": {
+    "placeholders": {
+      "count": {
+        "type": "Object"
+      }
+    }
+  },
+  "otherMusicTitle": "Other music · {count}",
+  "@otherMusicTitle": {
+    "placeholders": {
+      "count": {
+        "type": "Object"
+      }
+    }
+  },
+  "towerMore": "More",
+  "floorOne": "Floor {floor}",
+  "@floorOne": {
+    "placeholders": {
+      "floor": {
+        "type": "Object"
+      }
+    }
+  },
+  "floorRange": "Floors {from}–{to}",
+  "@floorRange": {
+    "placeholders": {
+      "from": {
+        "type": "Object"
+      },
+      "to": {
+        "type": "Object"
+      }
+    }
+  },
+  "floorsMore": "{floors} · {count} more",
+  "@floorsMore": {
+    "placeholders": {
+      "floors": {
+        "type": "Object"
+      },
+      "count": {
+        "type": "Object"
+      }
+    }
+  },
+  "noSongOn": "{label} · no song",
+  "@noSongOn": {
+    "placeholders": {
+      "label": {
+        "type": "Object"
+      }
+    }
+  },
+  "picked": "Picked",
+  "pick": "Pick",
+  "moreFloorSongs": "More songs from this floor",
+  "linkCopied": "Link copied: {uri}",
+  "@linkCopied": {
+    "placeholders": {
+      "uri": {
+        "type": "Object"
+      }
+    }
+  },
+  "openOnWiki": "Open on the wiki",
+  "lobbyMusic": "Lobby & winroom music",
+  "sortTitle": "Title",
+  "sortArtist": "Artist",
+  "sortRecent": "Recently added",
+  "sortDuration": "Duration",
+  "favorites": "Favorites",
+  "statsYears": "Years",
+  "statsMonths": "Months",
+  "statsWeeks": "Weeks",
+  "statsDays": "Days",
+  "statsHours": "Hours",
+  "unknownArtist": "Unknown artist",
+  "monthNames": "January,February,March,April,May,June,July,August,September,October,November,December",
+  "monthNamesInDate": "January,February,March,April,May,June,July,August,September,October,November,December",
+  "weekdayShort": "Mon,Tue,Wed,Thu,Fri,Sat,Sun",
+  "weekdayNames": "Monday,Tuesday,Wednesday,Thursday,Friday,Saturday,Sunday",
+  "monthShort": "Jan,Feb,Mar,Apr,May,Jun,Jul,Aug,Sep,Oct,Nov,Dec",
+  "dateLong": "{month} {day}, {year}",
+  "@dateLong": {
+    "placeholders": {
+      "day": {
+        "type": "int"
+      },
+      "month": {
+        "type": "Object"
+      },
+      "year": {
+        "type": "int"
+      }
+    }
+  },
+  "dayAndMonth": "{month} {day}",
+  "@dayAndMonth": {
+    "placeholders": {
+      "day": {
+        "type": "int"
+      },
+      "month": {
+        "type": "Object"
+      }
+    }
+  },
+  "weekInMonth": "{month} {from}–{to}, {year}",
+  "@weekInMonth": {
+    "placeholders": {
+      "from": {
+        "type": "int"
+      },
+      "to": {
+        "type": "int"
+      },
+      "month": {
+        "type": "Object"
+      },
+      "year": {
+        "type": "int"
+      }
+    }
+  },
+  "weekAcrossMonths": "{start} – {end}",
+  "@weekAcrossMonths": {
+    "placeholders": {
+      "start": {
+        "type": "Object"
+      },
+      "end": {
+        "type": "Object"
+      }
+    }
+  },
+  "elapsedYears": "{n, plural, one{1 year} other{{n} years}}",
+  "@elapsedYears": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "elapsedMonths": "{n, plural, one{1 month} other{{n} months}}",
+  "@elapsedMonths": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "elapsedDays": "{n, plural, one{1 day} other{{n} days}}",
+  "@elapsedDays": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "skippedFloors": "{n, plural, one{Skipped 1 floor without a link} other{Skipped {n} floors without a link}}",
+  "@skippedFloors": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "floorsInTowers": "{floors, plural, one{1 floor} other{{floors} floors}} in {towers, plural, one{1 tower} other{{towers} towers}}",
+  "@floorsInTowers": {
+    "placeholders": {
+      "floors": {
+        "type": "int"
+      },
+      "towers": {
+        "type": "int"
+      }
+    }
+  },
+  "sectionAlternative": "Alternative",
+  "sectionTemporarily": "Temporarily",
+  "sectionPreviously": "Previously",
+  "areaTag": "Area {number}",
+  "@areaTag": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "hintEtoh": "Every tower of a realm but its citadels stands on its strip. Tap a realm.",
+  "hintTea": "Every tower of an area but its citadels and obelisks stands on its strip. Tap an area.",
+  "devVersion": "development version",
+  "dlStarting": "Sending to the server…",
+  "dlQueued": "Queued on the server",
+  "dlServer": "Server downloading {percent}%",
+  "@dlServer": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "dlConverting": "Server preparing MP3 {percent}%",
+  "@dlConverting": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "dlToDevice": "Sending to this device {percent}%",
+  "@dlToDevice": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "dlDone": "Done",
+  "dlFailed": "Failed",
+  "dlCouldNot": "Couldn't download the song.",
+  "dlSummary": "{n, plural, one{Downloading 1 song} other{Downloading {n} songs}}",
+  "@dlSummary": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "dlSummaryQueued": " ({n} queued)",
+  "@dlSummaryQueued": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "dlSummaryFailed": "{n, plural, one{1 failed} other{{n} failed}}",
+  "@dlSummaryFailed": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "dlAddedOnline": "Added to the Library (online): {what}",
+  "@dlAddedOnline": {
+    "placeholders": {
+      "what": {
+        "type": "Object"
+      }
+    }
+  },
+  "dlAddedOnlineGone": "Added to the Library (online): {what}. The playlist \"{name}\" no longer exists.",
+  "@dlAddedOnlineGone": {
+    "placeholders": {
+      "what": {
+        "type": "Object"
+      },
+      "name": {
+        "type": "Object"
+      }
+    }
+  },
+  "dlAddedToOnline": "Added to \"{name}\" (online): {what}",
+  "@dlAddedToOnline": {
+    "placeholders": {
+      "name": {
+        "type": "Object"
+      },
+      "what": {
+        "type": "Object"
+      }
+    }
+  },
+  "dlAddedGone": "Added to the Library: {title}. The playlist \"{name}\" no longer exists.",
+  "@dlAddedGone": {
+    "placeholders": {
+      "title": {
+        "type": "Object"
+      },
+      "name": {
+        "type": "Object"
+      }
+    }
+  },
+  "dlAddedTo": "Added to \"{name}\": {title}",
+  "@dlAddedTo": {
+    "placeholders": {
+      "name": {
+        "type": "Object"
+      },
+      "title": {
+        "type": "Object"
+      }
+    }
+  },
+  "dlSongAlready": "The song is already in the playlist \"{name}\": {title}",
+  "@dlSongAlready": {
+    "placeholders": {
+      "name": {
+        "type": "Object"
+      },
+      "title": {
+        "type": "Object"
+      }
+    }
+  },
+  "dlAddedLibrary": "Added to the Library: {title}",
+  "@dlAddedLibrary": {
+    "placeholders": {
+      "title": {
+        "type": "Object"
+      }
+    }
+  },
+  "errNoSpace": "The device is out of space.",
+  "errWrite": "Couldn't save the file on the device.",
+  "errBadResponse": "The server answered in a way the app doesn't understand. Update the server and the app.",
+  "errGeneric": "Something went wrong. Try again.",
+  "errConflict": "The server has a newer version of this playlist.",
+  "errToken": "The server didn't accept the token. Pair the device again.",
+  "errStatus": "The server returned an error ({code}).",
+  "@errStatus": {
+    "placeholders": {
+      "code": {
+        "type": "int"
+      }
+    }
+  },
+  "errFileStatus": "Couldn't get the file from the server ({code}).",
+  "@errFileStatus": {
+    "placeholders": {
+      "code": {
+        "type": "int"
+      }
+    }
+  },
+  "errIncomplete": "The file arrived incomplete. Try again.",
+  "errChecksum": "The file arrived damaged (the checksum doesn't match).",
+  "badAddress": "Invalid server address.",
+  "enterToken": "Enter the token.",
+  "otherProgram": "Another program is running at this address, not the Looplane server.",
+  "tokenWrong": "The server rejected the token. Check that it's copied exactly.",
+  "cannotConnect": "I can't connect to {url}. Check that the phone is on the same network as the computer and that the server is running.",
+  "@cannotConnect": {
+    "placeholders": {
+      "url": {
+        "type": "Object"
+      }
+    }
+  },
+  "copyName": "{name} (copy)",
+  "@copyName": {
+    "placeholders": {
+      "name": {
+        "type": "Object"
+      }
+    }
+  },
+  "sharedFolderKeeps": "On this computer the files are in the server's folder, so they stay.",
+  "keepsWholeLibrary": "This device keeps the whole Library. To free up space, choose syncing only selected playlists in Settings.",
+  "syncConnecting": "Connecting",
+  "syncSending": "Sending changes",
+  "syncReceiving": "Getting changes",
+  "syncFiles": "Downloading files",
+  "syncProgressLine": "{phase}: {done} of {total} ({current})",
+  "@syncProgressLine": {
+    "placeholders": {
+      "phase": {
+        "type": "Object"
+      },
+      "done": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      },
+      "current": {
+        "type": "Object"
+      }
+    }
+  },
+  "logRemoved": "Removed from the library: {title}",
+  "@logRemoved": {
+    "placeholders": {
+      "title": {
+        "type": "Object"
+      }
+    }
+  },
+  "logSynced": "Sync: downloaded {count} files.",
+  "@logSynced": {
+    "placeholders": {
+      "count": {
+        "type": "Object"
+      }
+    }
+  },
+  "logSyncedFailed": "Sync: downloaded {count} files, failed: {failed}.",
+  "@logSyncedFailed": {
+    "placeholders": {
+      "count": {
+        "type": "Object"
+      },
+      "failed": {
+        "type": "Object"
+      }
+    }
+  },
+  "logSyncFailed": "Sync failed: {error}",
+  "@logSyncFailed": {
+    "placeholders": {
+      "error": {
+        "type": "Object"
+      }
+    }
+  },
+  "logServerNewer": "Playlist \"{name}\": the server had a newer change from another device; the server's version stays.",
+  "@logServerNewer": {
+    "placeholders": {
+      "name": {
+        "type": "Object"
+      }
+    }
+  },
+  "logSendFailed": "Couldn't send a change ({kind}): {message}",
+  "@logSendFailed": {
+    "placeholders": {
+      "kind": {
+        "type": "Object"
+      },
+      "message": {
+        "type": "Object"
+      }
+    }
+  },
+  "logReplaced": "Playlist \"{name}\": a newer change from another device replaced the change from this device.",
+  "@logReplaced": {
+    "placeholders": {
+      "name": {
+        "type": "Object"
+      }
+    }
+  },
+  "addToPlaylistAction": "Add to playlist",
+  "noListeningYear": " · most of the year",
+  "earlierMark": "(earlier)",
+  "dayMonthNumeric": "{month}/{day}",
+  "@dayMonthNumeric": {
+    "placeholders": {
+      "day": {
+        "type": "Object"
+      },
+      "month": {
+        "type": "Object"
+      }
+    }
+  },
+  "dateNumeric": "{month}/{day}/{year}",
+  "@dateNumeric": {
+    "placeholders": {
+      "day": {
+        "type": "Object"
+      },
+      "month": {
+        "type": "Object"
+      },
+      "year": {
+        "type": "Object"
+      }
+    }
+  },
+  "towerPause": "Pause",
+  "continueButton": "Continue",
+  "skip": "Skip",
+  "tutorialNext": "Next",
+  "getStarted": "Get started",
+  "howToUse": "How to use Looplane",
+  "tutorialTickHint": "Tick each point to continue.",
+  "tutorialBack": "Back",
+  "tutorialCopy": "Copy",
+  "tutorialCopied": "Copied",
+  "tutorialSetupTitle": "Set up the server on your computer",
+  "setupUnpack": "Unpack the server folder",
+  "setupUnpackBody": "Unzip Looplane-Server to a place where it can stay, for example C:\\Looplane-Server. Don’t move it later.",
+  "setupInstall": "Install Python and ffmpeg",
+  "setupInstallBody": "Press the Windows key, open Terminal, run both lines one at a time, then close it. Already installed? Just tick.",
+  "setupRun": "Run the setup script",
+  "setupRunBody": "In the server folder, right-click → Open in Terminal, then run this. It downloads the server’s libraries and makes the server start whenever you sign in.",
+  "setupFirewall": "Allow it on your home network",
+  "setupFirewallBody": "If Windows Firewall asks about pythonw.exe, allow private networks only, not public ones.",
+  "setupCheck": "Check that it answers",
+  "setupCheckBody": "Open this address in a browser on the computer. You should see \"status\":\"ok\".",
+  "tutorialConnectTitle": "Connect your devices",
+  "connectWifi": "Phone on the same Wi-⁠Fi",
+  "connectWifiBody": "Put the phone on the same Wi-⁠Fi as the computer.",
+  "connectShow": "Show the code",
+  "connectShowBody": "On the computer: Settings → Pair a phone. Show the code to nobody else: it opens your library.",
+  "connectScan": "Scan it with the phone",
+  "connectScanBody": "On the phone: Settings → Connect to server → Scan QR code.",
+  "welcomeTagline": "Your music on your own computer, and on every device you use.",
+  "setupLead": "Looplane keeps your music on your own computer. Set it up once; it takes about five minutes.",
+  "connectLead": "On the computer there is nothing to do: the app finds the server by itself. On a phone:",
+  "serverGuide": "Server setup guide",
+  "tourTapHint": "Press the highlighted button",
+  "tourDone": "Got it",
+  "tourDiscoverTap": "Open Discover: this is where you find new music.",
+  "tourDiscoverSearch": "Type a title or an artist, or paste a link from YouTube, SoundCloud or Spotify. Download a song to keep it on this device, or add it online to listen without downloading.",
+  "tourTowers": "Tower music: the songs of every floor in EToH and TEA. Play a whole tower, or make a playlist from it.",
+  "tourLibraryTap": "Now open Library.",
+  "tourLibrary": "Everything you add lands here. This button picks several songs at once, to add them to a playlist; the heart on a song adds it to Favorites.",
+  "tourPlaylists": "Your playlists and Favorites live in Playlists.",
+  "tourSettingsTap": "Last stop: open Settings.",
+  "tourServer": "Connect this device to the server here. On a phone, scan the QR code that the computer shows under Pair a phone.",
+  "tourGuide": "Change the look and the language, and open this guide again here. New versions appear further down, under App version.",
+  "appearance": "Appearance",
+  "appearanceTheme": "Theme",
+  "themeNight": "Night",
+  "appearanceBackground": "Background",
+  "gradientPlain": "Plain",
+  "appearanceStrength": "Gradient strength",
+  "strengthSubtle": "Subtle",
+  "strengthBalanced": "Balanced",
+  "strengthVivid": "Vivid",
+  "appearanceAccent": "Accent color",
+  "accentGreen": "Green",
+  "accentTeal": "Teal",
+  "accentLime": "Lime",
+  "accentBlue": "Blue",
+  "accentIndigo": "Indigo",
+  "accentViolet": "Violet",
+  "accentFuchsia": "Fuchsia",
+  "accentPink": "Pink",
+  "accentRose": "Rose",
+  "accentGold": "Gold",
+  "appearanceTextSize": "Text size",
+  "textSmall": "Small",
+  "textDefault": "Default",
+  "textLarge": "Large",
+  "textLarger": "Larger",
+  "appearanceCompact": "Compact lists",
+  "appearanceCompactHint": "More songs fit on the screen.",
+  "appearanceReset": "Back to default",
+  "appearancePreview": "Preview",
+  "appearancePlayerBar": "Player bar",
+  "playerBarCover": "Song cover",
+  "playerBarClear": "See-through",
+  "playerBarPage": "Background",
+  "playerBarBlack": "Black",
+  "playerBarAccent": "Accent",
+  "appearanceTiles": "Tiles",
+  "appearanceTilesHint": "How much of the background shows through tiles, fields and bars",
+  "tilesSeeThrough": "{percent}% see-through",
+  "@tilesSeeThrough": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "appearanceFont": "Font",
+  "fontSystem": "System",
+  "themeGlass": "Glass",
+  "playlistCount": "{n, plural, one{1 playlist} other{{n} playlists}}",
+  "@playlistCount": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "dragToReorder": "Drag to change the order",
+  "orderDone": "Done",
+  "editPlaylist": "Edit",
+  "editPlaylistHint": "Tap − to remove a song; drag its grip, or hold it, to move it.",
+  "navStatsTab": "Stats",
+  "volume": "Volume",
+  "removeFromQueue": "Remove from the queue",
+  "keyboardShortcuts": "Keyboard shortcuts",
+  "keyPlayPause": "Play or pause",
+  "keyNextPrev": "Next or previous song",
+  "keyVolume": "Louder or quieter",
+  "keySearch": "Search",
+  "keyFavorite": "Add the playing song to Favorites, or take it out",
+  "keySelectAll": "Select every song in the list",
+  "keyDelete": "Remove the selected songs",
+  "keySpaceName": "Space",
+  "keyDeleteName": "Delete",
+  "gradNameLooplane": "Looplane",
+  "gradNameInstagram": "Festival",
+  "gradNameSunset": "Sunset",
+  "gradNameOcean": "Ocean",
+  "gradNamePurpleLove": "Purple Love",
+  "gradNameCoolBlues": "Cool Blues",
+  "gradNameMojito": "Mojito",
+  "gradNameCosmicFusion": "Cosmic Fusion",
+  "gradNameFrost": "Frost",
+  "gradNameFlare": "Flare",
+  "gradNameSweetMorning": "Sweet Morning",
+  "gradNameCelestial": "Celestial",
+  "gradNameAmethyst": "Amethyst",
+  "gradNameKashmir": "Kashmir",
+  "gradNameWitchingHour": "Witching Hour",
+  "gradNameNeonLife": "Neon Life",
+  "gradNameBlurryBeach": "Blurry Beach",
+  "gradNameBloodyMary": "Bloody Mary",
+  "gradNameMoonlitAsteroid": "Moonlit Asteroid"
+}

@@ -1,0 +1,166 @@
+__NOEDITSECTION____NOTOC__{{BetterQuote
+|text=Holy cow! You beat the Tower of Hecc! This was actually the very first tower added to this game. We've come a long way...<ref group="lower-alpha">Original badge description reads: "Holy cow! You beat the Tower of Hell, have this amazing badge! If you cheated, shame on you, no repsec 4 u".</ref><!--ik we're supposed to use american but the description didn't have a period so idk-->
+|quoter=Badge description|name=[https://www.roblox.com/badges/2125363409 Beat The {{PAGENAME}}]}}
+{{Tab|Hard|R1}}
+{{TowerInfobox
+| title1=[[File:ToHtitle.webp|250px]]
+| image1=ToH R1 Revamp.png
+| type_of_tower=[[Tower]]
+| number_of_floors=10
+| stars={{Stars|Gold|25px}} [[Gold Star]]
+| found_in={{Emblem|R1}} [[Ring 1]]
+{{Emblem|LR1}} [[Legacy Ring 1]]<br>
+{{Emblem|AF2019}} [[April Fools 2019]]
+| difficulty=*{{MainDifficulty|3.30}}
+*{{DifficultyName|4}} (Iced Over)
+| creator(s)={{PlayerName|Obren}}
+| length=
+| previous_difficulty=*{{DifficultyName|4}} (Present Rush)
+*{{DifficultyName|2}} (Safety Net Edition)
+*{{DifficultyNumNoLink|3.42}}
+*{{DifficultyNumNoLink|3.45}}
+*{{DifficultyNameNoLink|3|MH}}
+*{{DifficultyName|4|B}}
+| original_difficulty={{DifficultyNameNoLink|3|HP}}
+| previous_names=Tower of Hell
+| caption1=ToH as seen in Ring 1.
+| date_added=20 February 2018
+| part count=1,175
+}}
+[[{{PAGENAME}}]] ('''ToH''') is a {{DifficultyName|3||20px}} difficulty, ascension-based [[Tower]] located in {{Emblem|R1|20px}} [[Ring 1]] and {{Emblem|LR1|20px}} [[Legacy Ring 1]]. It was made by {{PlayerName|Obren}}. It is known for being the first ever tower added to the game. It was also the first to introduce many custom mechanics, such as [[falling platform]]s, transparent parts, slides, [[Trip Part|trip parts]], [[killbrick]]s, and [[conveyor]]s.
+{{Header|Music}}
+<tabber>
+|-|Current=
+{| class="wikitable mw-collapsible" style="text-align:center;"
+! colspan="31" style="text-align:center; width:1%;" |{{PAGENAME}} Soundtrack<ref group="lower-alpha">The music in this tower used to be the default kit music until the 5th version of the '''EToH''' Tower Creation Kit was released. It has since been replaced with the music from [[Tower of Stress]].</ref>
+|-
+!Floor
+!Music
+|-
+!rowspan="2"|Floor 1
+|[https://youtu.be/_6QjyPHsLns Eva Twin - Main Theme (JP Version, Wii Shop Channel) (SiIvaGunner)]
+|-
+|'''Previously:''' [https://youtu.be/yyjUmv1gJEg Wii Shop Channel - Main Theme]<ref group="lower-alpha">Prior to the Ring 1 lobby revamp, the first floor did not feature a music zone, playing the lobby's soundtrack by default.</ref>
+|-
+|Room of Bad Inside Jokes (RoBIJ)
+|[https://create.roblox.com/store/asset/1836526638 <nowiki>Dave Bronze - King of Funk [APM Library]</nowiki>]
+|-
+!Floor 2
+|[https://youtu.be/nLnuE2kHdMs Kevin MacLeod - There It Is]
+|-
+!rowspan="2"|Floor 3
+|[https://youtu.be/sMcWOaJFuw0 Kevin MacLeod - Carefree]
+|-
+|'''Temporarily:'''<ref group="lower-alpha">Due to copyright issues with the original Floor 3 music.</ref> [https://youtu.be/SH3asKln2s8 Kevin MacLeod - Overcast]
+|-
+!Floor 4
+|[https://youtu.be/DcJFdCmN98s The Gregory Brothers - Oh My Dayum (ft. Daym Drops)]
+|-
+!Floor 5
+|[https://youtu.be/Z4LPfwxclAI Kevin Macleod - Ouroboros]
+|-
+!Floor 6
+|[https://youtu.be/YNlsnaebPJs Kevin MacLeod - Latin Industries]
+|-
+!Floor 7
+|[https://youtu.be/uJ42j3FJwqc <nowiki>Solomon Bear - VIP Me (a) [APM Library]</nowiki>]
+|-
+!Floor 8
+|[https://youtu.be/UlY4bT81m-U <nowiki>Ilan Abou - Intense Motivation [APM Library]</nowiki>]
+|-
+!Floor 9
+|[https://youtu.be/vTpkhnZ6TvA <nowiki>Willi Schneider - Really Fast [APM Library]</nowiki>]
+|-
+!Floor 10
+|[https://youtu.be/BDWoZ3Gg29w <nowiki>Sonoton Music - Stadium Rave (A) [APM Library]</nowiki>]
+|}
+|-|Previous=
+{| class="wikitable mw-collapsible" style="text-align:center;"
+! colspan="31" style="text-align:center; width:1%;" |{{PAGENAME}} Previous Soundtrack
+|-
+!Floor
+!Music
+|-
+!Floor 5
+|[https://youtu.be/jeAx8pkloYk Paul Engemann - Scarface (Push It To The Limit)]
+|-
+!Floor 6
+|[https://youtu.be/w_TxAtoahLs Cyranek & GodOVA - This Is September]
+|-
+!Floor 7
+|[https://youtu.be/jITFCBkAsik Adam Szabo - One Day (Funky Mix)]
+|-
+!Floor 8
+|[https://youtu.be/74o8ctrIstU Crypt of the Necrodancer - Death Metal (Family Loudness Mashup) ]
+|-
+!Floor 9
+|[https://youtu.be/SRbhLtjOiRc Initial D - Night of Fire]
+|-
+!Floor 10
+|[https://youtu.be/3cXjcKTRWcg Neil Cicierega - The End]
+|}
+</tabber>
+{{Header|Floor Colors}}
+<tabber>
+|-|Floors=
+{{ColorTableHeader|table-name=Floor}}
+{{ColorTableRow|163|162|165|name=Floor 1}}
+{{ColorTableRow|196|40|28|name=Floor 2}}
+{{ColorTableRow|226|155|64|name=Floor 3}}
+{{ColorTableRow|245|205|48|name=Floor 4}}
+{{ColorTableRow|75|151|75|name=Floor 5}}
+{{ColorTableRow|0|143|156|name=Floor 6}}
+{{ColorTableRow|13|105|172|name=Floor 7}}
+{{ColorTableRow|140|91|159|name=Floor 8}}
+{{ColorTableRow|255|102|204|name=Floor 9}}
+{{ColorTableRow|255|0|191|name=Floor 10}}
+{{ColorTableEnd}}
+|-|Other=
+{{ColorTableHeader|table-name=Part|reflectance=yes|ncs=4}}
+{{ColorTableRow|196|40|28|name=Red Ball|head=Floor 1|hrs=3|ncs=3|rf=0}}
+{{ColorTableRow|253|234|141|name=Light Yellow Ball|ncs=3|rf=0}}
+{{ColorTableRow|245|205|48|name=Yellow Balls|ncs=3|rf=0}}
+{{ColorTableRow|136|136|136|name=Benches|head=Floor 10|hrs=14|ncs=3|rf=0}}
+{{ColorTableRow|27|42|53|name=Signs|ncs=3|rf=0}}
+{{ColorTableRow|163|162|165|name=Main|head=Tim|hrs=2|ncs=2|rf=0}}
+{{ColorTableRow|39|70|45|name=Torso|ncs=2|rf=0}}
+{{ColorTableRow|255|152|220|name=Bundun|ncs=3|rf=0}}
+{{ColorTableRow|176|52|133|name=Main|head=Planters|hrs=9|ncs=2|rf=0}}
+{{ColorTableRow|138|56|106|name=Detail|ncs=2|rf=0}}
+{{ColorTableRow|103|68|55|name=Dirt|ncs=2|rf=0}}
+{{ColorTableRow|134|81|51|name=Primary|head=Trunk|hrs=2|rf=0}}
+{{ColorTableRow|172|105|66|name=Secondary|rf=0}}
+{{ColorTableRow|194|202|209|name=Primary|head=Leaves|hrs=4|rf=0}}
+{{ColorTableRow|50|89|56|name=Secondary|rf=0}}
+{{ColorTableRow|57|102|64|name=Tertiary|rf=0}}
+{{ColorTableRow|39|70|45|name=Quaternary|rf=0}}
+{{ColorTableRow|227|227|227|name=Clouds|ncs=4|rf=0.2}}
+{{ColorTableEnd}}
+</tabber>
+{{Header|Secrets}}
+<tabber>
+|-|Room of Bad Inside Jokes=
+<div align=center><font size=5>Room of Bad Inside Jokes</font></div>
+On the first floor, go to the back left corner, and you will be able to find a transparent flip part. Flip through it, and you will find the secret room. This secret room is known as the '''Room of Bad Inside Jokes''', or '''RoBIJ'''. A secret obtainable badge is located here, as well as multiple images of '''EToH''' inside jokes. It previously contained a button that summoned rising lava into the tower, but it was removed shortly after modifiers released.
+|-|Balcony=
+<div align=center><font size=5>Balcony</font></div>
+At the end of the tenth floor, there is an uncollidable transparent wall that leads to a balcony. This was added when Australian Youtuber and Twitch Streamer [https://youtube.com/@Bundun Bundun], alongside his friend Tim, beat the tower on 12 February 2025.<ref>A video of the completion can be found [https://youtu.be/DLPv39lBk9Y here].</ref>
+</tabber>
+{{Header|Trivia}}
+*This tower is the first known tower-style obby on Roblox.<ref group="lower-alpha">In early '''JToH''', the tower used to have the [[Hint#Other Hints|"'''FIRST TOWER'''" hint]].</ref> It also inspired many other games, including the entirety of '''EToH''' itself and the randomly generated, mainstream obstacle course game [https://www.roblox.com/games/1962086868 ''Tower of Hell''].<ref>"[https://discord.com/channels/551741409624064011/551741928904065044/731028706277195786 ToH was inspired by KToH, which JToH is a successor to]" - {{PlayerName|Juke}}</ref>
+*During the time this was the only tower in-game, players automatically spawned inside of it until the addition of [[Tower of Screen Punching]]. Additionally, the [[Cat Therapy]] used to be located in one of the tower's corners.<ref>[https://youtu.be/UhiudcGmuOo Kiddie's Tower Of Hell World Records 7/21/2018]</ref>
+*This tower's name was changed due to Roblox moderation. Additionally, the game's name temporarily changed to "'''Kiddie's Towers of Hecc'''", being eventually reverted to its original title.
+*This tower used to contain signs on several sections of it, which were also visible in the [[Legacy Event 2023]]. 
+*This tower can be found in [https://www.roblox.com/games/2180357607 ''Perpetual Adventure''], a game by {{PlayerName|Jukecallaa}}, as a part of an event.
+**It can be found in stage 265S, a substage of stage 265, and beating it would have rewarded the player with the badge "''[https://www.roblox.com/badges/1800003848440769 badg]''", which is now unobtainable.
+{{Header|Gallery}}
+<gallery widths="185" spacing="small" columns="3" captionsize="large" captionalign="center" hideaddbutton="true">
+ToH Portal Revamp.png|<b>ToH</b>'s [[portal]].
+Tohmore.png|<b>ToH</b>'s [[badge]].
+</gallery>
+''To view more images relating to [[{{PAGENAME}}]], click [[/Gallery|here]].''
+{{Tower Navbox}}
+{{Reflist}}
+[[Category:Towers]]
+[[Category:Ascending]]
+[[Category:Ring 1]]

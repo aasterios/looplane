@@ -1,0 +1,99 @@
+__NOEDITSECTION____NOTOC__
+{{NeedsLinks|2}}
+{{BetterQuote
+|text=To Be Decided.
+|quoter=Place description}}
+{{Tab|Horrific|TFH}}
+{{TowerInfobox
+|caption1=ToTFM as seen in The Final Horizon.
+|type_of_tower=[[:Category:Towers|Tower]]
+|number_of_floors=10
+|found_in={{Area|5}}
+|difficulty={{MainDifficulty|12.99}}
+|previous_difficulty=
+|creator(s)='''Original:'''
+*Nosav
+*{{PlayerName|geb}}
+'''Revamp:'''
+*{{PlayerName|Zak}}<ref group="lower-alpha" name="uc">Uncredited due to controversy surrounding him.</ref>
+|warning(s)=
+*{{Warning|j}}
+*{{Warning|l}}
+*{{Warning|i}}
+*{{Warning|p}}
+*{{Warning|t}}
+|length={{Length|45}}
+|image1=ToTFM.png
+|previous_name(s)=|date_added=
+November 28th, 2026
+|}}
+
+[[{{PAGENAME}}]] ('''ToTFM''') is a {{DifficultyName|12||20px}} difficulty, mixed-progression-based [[:Category:Towers|Tower]] located in {{Area|5|20px}}. It was originally made by Nosav and {{PlayerName|geb}} before later being remade by {{PlayerName|Zak}}.<ref group="lower-alpha" name="uc"/> It was the last tower Nosav made before he retired from tower building. It can be played in-game or in its own place [https://www.roblox.com/games/136969440457523 here].
+
+{{Header|Music}}
+{| class="wikitable mw-collapsible" style="text-align:center;"
+! colspan="3" style="text-align:center; width:1%;" |{{PAGENAME}} Soundtrack
+|-
+!Floor
+!Music
+|-
+!Floor 1A
+|[https://www.youtube.com/watch?v=Rdxy3J_acRE Sega Marine Fishing - The Offing]
+|-
+!Floor 2A-4A
+|[https://www.youtube.com/watch?v=VVTKA04ip_E Konrya - Human Music]
+|-
+!Floor 4B-1B
+|[https://www.youtube.com/watch?v=Sw38TIyIoFQ LawnReality - Night]
+|-
+!Floor 5
+|[https://www.youtube.com/watch?v=vbamxVatGjI Waveshaper - Fight Against Time]
+|-
+!Floor 6A-8A
+|[https://www.youtube.com/watch?v=0aYIMBb9zz4 Phaserland - Flip The Switch]
+|-
+!Floor 9
+|[https://www.youtube.com/watch?v=ueaSBRS0l6I Amazing Police - Different Machine]
+|-
+!Floor 8B-6B
+|[https://www.youtube.com/watch?v=HIpUlU_4QT0 Phaserland - Lime Lagoon]
+|-
+!Floor 6C-7C
+|[https://www.youtube.com/watch?v=BUOkud7Hyk8 Vulta (feat. Tablation) - Murder At The Arcade]
+|-
+|Break Area
+|Michael Jackson - Beat It (Po-one Instrumental Rework)
+|-
+!Floor 10
+|Mariya Takeuchi - Plastic Love (Astrophysics Remix) (ToTFM mix)
+|}
+{{Header|Floor Colors}}
+{{ColorTable}}
+{{ColorTableHeader|table-name=Floor|progno=yes|reflectance=yes|ncs=2}}
+{{ColorTableRow|pn=1, 7|145|189|195|name=Floor 1|rf=0|ncs=2}}
+{{ColorTableRow|pn=2, 6|173|99|100|name=Floor 2|rf=0|ncs=2}}
+{{ColorTableRow|pn=3, 5|0|85|127|name=Floor 3|rf=0|ncs=2}}
+{{ColorTableRow|pn=4|216|76|172|name=Floor 4|rf=0|ncs=2}}
+{{ColorTableRow|pn=8|143|150|255|name=Floor 5|rf=0|ncs=2}}
+{{ColorTableRow|pn=10, 16|194|64|105|name=Floor 6|rf=0|ncs=2}}
+{{ColorTableRow|pn=9, 11, 15, 17|77|231|113|name=Floor 7|rf=0|ncs=2}}
+{{ColorTableRow|pn=12, 14|213|115|61|name=Floor 8|rf=0|ncs=2}}
+{{ColorTableRow|pn=13|159|243|233|name=Floor 9|rf=0|ncs=2}}
+{{ColorTableRow|184|163|177|head=Floor 10|name=Primary|hrs=3|rf=0|pn=18}}
+{{ColorTableRow|141|130|184|name=Secondary|rf=0}}
+{{ColorTableRow|174|140|203|name=Tertiary|rf=0.3}}
+{{ColorTableEnd}}
+{{Header|History}}
+*This tower was originally finished in 2022 by Apple_FlavoredWater and uuuuuuuurchinnnnnnnn and was initially placed at {{DifficultyNameNoLink|12||20px}}. However, after being verified, it was later moved down to {{DifficultyName|11||20px}} by request of the verifier themselves. This version can be played in its own place [https://www.roblox.com/games/9335211307 here].
+**The entire tower was eventually revamped from the ground up built solo by {{PlayerName|Zak}}. The revamp is considered to be much harder than the original version, causing it to eventually move up to the top of the Horrific difficulty.
+{{Header|Gallery}}
+<gallery widths="185" spacing="small" columns="3" captionsize="large" captionalign="center" hideaddbutton="true">
+File:ToTFMPortalRemovedCredit.png|'''ToTFM''''s portal.
+File:ToTFM (Portal) (Other Location).png|<b>ToTFM</b><nowiki/>'s portal before {{PlayerName|Zak}} was uncredited.
+File:OGToTFM.png|The original version of '''ToTFM'''. 
+</gallery>
+{{Reflist}}
+{{Tower Navbox}}
+[[Category:Towers]]
+[[Category:Mixed Progression]]
+[[Category:Unverified]]
